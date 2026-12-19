@@ -1,0 +1,2002 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Kaysan RD Mobilindo - Showroom Mobil Bekas Berkualitas & Bergaransi</title>
+  <meta name="description" content="Kaysan RD Mobilindo - Jual beli mobil bekas berkualitas, lulus inspeksi 160 titik, bebas tabrak & banjir, garansi mesin transmisi, cash & kredit DP ringan." />
+
+  <!-- Anti-FOUC Dark/Light Theme Script -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('kaysan_hybrid_theme');
+      if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    })();
+  </script>
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            brand: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+              800: '#92400e',
+              900: '#78350f'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Running Ticker */
+    @keyframes tickerScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: tickerScroll 28s linear infinite;
+    }
+    .ticker-track:hover { animation-play-state: paused; }
+
+    /* Seamless Infinite Loop Sliders */
+    @keyframes marqueeLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-wrapper {
+      overflow: hidden;
+      width: 100%;
+    }
+    .marquee-track {
+      display: flex;
+      gap: 1.25rem;
+      width: max-content;
+      animation: marqueeLeft 26s linear infinite;
+    }
+    .marquee-track:hover { animation-play-state: paused; }
+    .inline-edit-active .marquee-track {
+      animation: none !important;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+    .inline-edit-active .marquee-clone {
+      display: none !important;
+    }
+
+    /* Inline Edit Highlight */
+    .inline-edit-active [data-editable] {
+      outline: 2px dashed #f59e0b;
+      outline-offset: 3px;
+      cursor: text;
+      border-radius: 6px;
+    }
+    .inline-edit-active [data-editable]:focus {
+      outline: 2px solid #d97706;
+      background: rgba(245, 158, 11, 0.12);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 99px; }
+    .dark ::-webkit-scrollbar-thumb { background: #334155; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+      <!-- Logo (Double click/tap <= 900ms untuk buka Admin) -->
+      <div id="dealer-logo-trigger" class="flex items-center gap-2.5 min-w-0 cursor-pointer select-none" title="Kaysan RD Mobilindo">
+        <img id="header-logo-img" src="" alt="Logo" class="hidden w-9 h-9 rounded-lg object-cover border border-slate-200 dark:border-slate-700 shrink-0" />
+        <div id="header-logo-fallback" class="w-9 h-9 rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 text-white flex items-center justify-center font-black text-base shadow shrink-0">
+          KR
+        </div>
+        <div class="min-w-0">
+          <div id="header-dealer-name" class="font-extrabold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white min-w-0 truncate">
+            Kaysan RD Mobilindo
+          </div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Mobil Bekas Berkualitas</div>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-600 dark:text-slate-300">
+        <a href="#sec-hero" class="hover:text-brand-600 transition">Beranda</a>
+        <a href="#sec-katalog" class="hover:text-brand-600 transition">Katalog</a>
+        <a href="#sec-promo" class="hover:text-brand-600 transition">Promo</a>
+        <a href="#sec-simulasi" class="hover:text-brand-600 transition">Simulasi Kredit</a>
+        <a href="#sec-testimoni" class="hover:text-brand-600 transition">Testimoni</a>
+        <a href="#sec-location" class="hover:text-brand-600 transition">Kontak</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- Admin Buttons (Hidden by default) -->
+        <button id="btn-open-cms" onclick="openCmsModal()" class="hidden px-2.5 py-1.5 rounded-lg bg-slate-900 dark:bg-brand-600 text-white text-xs font-bold flex items-center gap-1.5 shadow">
+          <i class="fa-solid fa-sliders"></i><span class="hidden sm:inline">Editor</span>
+        </button>
+        <button id="btn-exit-admin-header" onclick="logoutAdmin()" class="hidden px-2.5 py-1.5 rounded-lg bg-rose-600 text-white text-xs font-bold flex items-center gap-1 shadow" title="Keluar Mode Admin">
+          <i class="fa-solid fa-right-from-bracket"></i><span class="hidden sm:inline">Keluar</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button onclick="toggleThemeMode()" aria-label="Ganti Tema" class="w-9 h-9 rounded-lg border border-slate-200 dark:border-slate-700 flex items-center justify-center text-slate-600 dark:text-amber-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <i class="fa-solid fa-moon dark:hidden"></i>
+          <i class="fa-solid fa-sun hidden dark:inline"></i>
+        </button>
+
+        <!-- CTA -->
+        <a href="#sec-form" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold shadow transition">
+          Cek Unit / Test Drive
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button onclick="toggleMobileMenu()" class="lg:hidden w-9 h-9 rounded-lg border border-slate-200 dark:border-slate-700 flex items-center justify-center">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 space-y-2 text-sm font-semibold">
+      <a href="#sec-hero" onclick="toggleMobileMenu()" class="block py-1.5">Beranda</a>
+      <a href="#sec-katalog" onclick="toggleMobileMenu()" class="block py-1.5">Katalog Mobil</a>
+      <a href="#sec-promo" onclick="toggleMobileMenu()" class="block py-1.5">Promo</a>
+      <a href="#sec-simulasi" onclick="toggleMobileMenu()" class="block py-1.5">Simulasi Kredit</a>
+      <a href="#sec-testimoni" onclick="toggleMobileMenu()" class="block py-1.5">Testimoni</a>
+      <a href="#sec-location" onclick="toggleMobileMenu()" class="block py-1.5">Kontak</a>
+    </div>
+  </header>
+
+  <!-- INLINE EDIT FLOATING BAR (Hidden by default) -->
+  <div id="inline-edit-bar" class="hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white px-4 py-2.5 rounded-full shadow-2xl border border-amber-500/50 flex items-center gap-3 text-xs font-semibold">
+    <span class="flex items-center gap-1.5 text-amber-400"><i class="fa-solid fa-pen-to-square"></i> Mode Edit Teks Aktif</span>
+    <button onclick="saveInlineTextsToServer()" class="px-3 py-1 rounded-full bg-brand-600 hover:bg-brand-500 text-white font-bold">Simpan ke Server</button>
+    <button onclick="toggleInlineEdit(false)" class="px-2.5 py-1 rounded-full bg-slate-700 hover:bg-slate-600">Selesai</button>
+  </div>
+
+  <!-- MAIN CONTAINER: 14 MODULAR SECTIONS -->
+  <main id="sortable-sections-container" class="flex flex-col">
+
+    <!-- 1. RUNNING TEXT -->
+    <section data-section-id="running" class="bg-slate-900 dark:bg-brand-700 text-white py-2 text-xs sm:text-sm font-semibold overflow-hidden border-b border-slate-800">
+      <div class="ticker-track">
+        <span id="running-text-1" class="px-8 whitespace-nowrap">🔥 PROMO BULAN INI: DP Mulai 15% • Garansi Mesin & Transmisi 1 Tahun • Bebas Tabrak & Banjir!</span>
+        <span id="running-text-2" class="px-8 whitespace-nowrap">🔥 PROMO BULAN INI: DP Mulai 15% • Garansi Mesin & Transmisi 1 Tahun • Bebas Tabrak & Banjir!</span>
+      </div>
+    </section>
+
+    <!-- 2. HERO SECTION -->
+    <section id="sec-hero" data-section-id="hero" class="relative py-12 lg:py-20 bg-gradient-to-b from-slate-100 to-slate-50 dark:from-slate-900 dark:to-slate-950">
+      <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 space-y-5">
+          <span id="hero-badge" data-editable="hero_badge" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 dark:bg-brand-900/40 text-brand-700 dark:text-brand-400 text-xs font-extrabold tracking-wide uppercase">
+            SHOWROOM MOBIL BEKAS BERGARANSI
+          </span>
+          <h1 id="hero-title" data-editable="hero_judul" class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-slate-900 dark:text-white">
+            Temukan Mobil Bekas Berkualitas, Transparan & Siap Pakai
+          </h1>
+          <p id="hero-subtitle" data-editable="hero_subjudul" class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
+            Setiap unit di Kaysan RD Mobilindo telah melewati inspeksi menyeluruh 160 titik, bebas tabrak, bebas banjir, kilometer asli, dan dokumen lengkap.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="#sec-katalog" class="px-6 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-lg shadow-brand-600/25 transition inline-flex items-center gap-2">
+              <i class="fa-solid fa-car-side"></i> Lihat Stok Unit
+            </a>
+            <button onclick="openWaDirect('Halo, saya ingin konsultasi stok mobil bekas di Kaysan RD Mobilindo.')" class="px-6 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 hover:border-brand-500 font-bold text-sm transition inline-flex items-center gap-2">
+              <i class="fa-brands fa-whatsapp text-emerald-500 text-base"></i> Tanya Sales
+            </button>
+          </div>
+
+          <!-- 3 Stat Boxes -->
+          <div class="grid grid-cols-3 gap-3 pt-4">
+            <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div data-editable="stat_1_val" class="text-lg sm:text-2xl font-black text-brand-600">160+</div>
+              <div data-editable="stat_1_lbl" class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium">Titik Inspeksi</div>
+            </div>
+            <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div data-editable="stat_2_val" class="text-lg sm:text-2xl font-black text-brand-600">1 Thn</div>
+              <div data-editable="stat_2_lbl" class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium">Garansi Mesin</div>
+            </div>
+            <div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div id="hero-stock-count" class="text-lg sm:text-2xl font-black text-brand-600">30+</div>
+              <div data-editable="stat_3_lbl" class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium">Unit Pilihan</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Showcase Image Card (tampil di mobile & desktop) -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800 bg-slate-900 aspect-[16/10]">
+            <img id="hero-image-el" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80" alt="Showroom Kaysan RD Mobilindo" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
+              <div>
+                <div class="text-[11px] font-bold text-amber-400 uppercase tracking-wider">Siap Test Drive & Inspeksi</div>
+                <div id="hero-sales-tag" class="text-white font-bold text-sm sm:text-base">Dilayani Langsung oleh Admin Kaysan RD</div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-emerald-500/90 text-white text-xs font-bold shrink-0">Stok Update</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SLIDE BANNER PROMO -->
+    <section data-section-id="slide" class="py-10 bg-white dark:bg-slate-950 border-y border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="relative rounded-2xl overflow-hidden shadow-lg bg-slate-900">
+          <div id="promo-slider-container" class="relative w-full aspect-[16/9] sm:aspect-[21/9]"></div>
+          <button onclick="prevSlide()" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/50 hover:bg-black/75 text-white flex items-center justify-center"><i class="fa-solid fa-chevron-left"></i></button>
+          <button onclick="nextSlide()" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/50 hover:bg-black/75 text-white flex items-center justify-center"><i class="fa-solid fa-chevron-right"></i></button>
+          <div id="promo-slider-dots" class="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-1.5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. VIDEO YOUTUBE -->
+    <section id="sec-video" data-section-id="video" class="py-12 hidden">
+      <div class="max-w-4xl mx-auto px-4">
+        <h2 data-editable="video_title" class="text-2xl font-extrabold text-center mb-6">Review Unit & Profil Showroom</h2>
+        <div class="rounded-2xl overflow-hidden shadow-xl aspect-video bg-black border border-slate-200 dark:border-slate-800">
+          <iframe id="youtube-iframe" class="w-full h-full" src="" title="YouTube Video" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. KEUNTUNGAN (4 KARTU) -->
+    <section data-section-id="advantages" class="py-14">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <h2 data-editable="adv_heading" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">Kenapa Beli di Kaysan RD Mobilindo?</h2>
+          <p data-editable="adv_sub" class="text-sm text-slate-600 dark:text-slate-400 mt-2">Beli mobil bekas rasa mobil baru tanpa rasa khawatir.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 flex items-center justify-center text-lg mb-4"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3 data-editable="adv_1_t" class="font-bold text-base mb-1.5">Lulus Inspeksi 160 Titik</h3>
+            <p data-editable="adv_1_d" class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">Dijamin bebas tabrak besar, bebas banjir, dan odometer asli tanpa putaran.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 flex items-center justify-center text-lg mb-4"><i class="fa-solid fa-gears"></i></div>
+            <h3 data-editable="adv_2_t" class="font-bold text-base mb-1.5">Garansi Mesin & Transmisi</h3>
+            <p data-editable="adv_2_d" class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">Dilengkapi perlindungan garansi mesin dan transmisi hingga 1 tahun.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 flex items-center justify-center text-lg mb-4"><i class="fa-solid fa-file-circle-check"></i></div>
+            <h3 data-editable="adv_3_t" class="font-bold text-base mb-1.5">Dokumen 100% Asli</h3>
+            <p data-editable="adv_3_d" class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">STNK, BPKB, dan faktur diverifikasi keabsahannya serta siap bantu balik nama.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 flex items-center justify-center text-lg mb-4"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+            <h3 data-editable="adv_4_t" class="font-bold text-base mb-1.5">Kredit Cepat & Tukar Tambah</h3>
+            <p data-editable="adv_4_d" class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">DP ringan mulai 15%, proses dibantu sampai approve, terima trade-in harga tinggi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. KATALOG MOBIL BEKAS (30+ UNIT READY + LOAD MORE) -->
+    <section id="sec-katalog" data-section-id="katalog" class="py-14 bg-white dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-extrabold text-brand-600 uppercase tracking-wider">Update Stok Realtime</span>
+            <h2 data-editable="katalog_heading" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1">Katalog Stok Mobil Pilihan</h2>
+          </div>
+          <!-- Search & Status Filter -->
+          <div class="flex flex-wrap gap-2">
+            <div class="relative flex-1 sm:flex-none">
+              <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+              <input id="catalog-search" type="text" oninput="resetAndRenderCatalog()" placeholder="Cari merk, tipe, tahun..." class="w-full sm:w-56 pl-8 pr-3 py-2 text-sm rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:border-brand-500" />
+            </div>
+            <select id="catalog-status-filter" onchange="resetAndRenderCatalog()" class="px-3 py-2 text-sm rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 font-semibold">
+              <option value="ALL">Semua Status</option>
+              <option value="READY">Ready Stock</option>
+              <option value="BOOKED">Booked</option>
+              <option value="TERJUAL">Terjual</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Pills -->
+        <div id="category-filters" class="flex flex-wrap gap-2 mb-6"></div>
+
+        <!-- Cars Grid -->
+        <div id="catalog-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+
+        <!-- Load More Button -->
+        <div id="load-more-wrapper" class="text-center mt-8 hidden">
+          <button onclick="loadMoreCars()" class="px-6 py-3 rounded-xl bg-slate-900 dark:bg-brand-600 hover:opacity-90 text-white font-bold text-sm shadow transition inline-flex items-center gap-2">
+            <i class="fa-solid fa-plus"></i> <span id="load-more-text">Tampilkan Lebih Banyak</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. BANNER PROMO -->
+    <section id="sec-promo" data-section-id="promo" class="py-14">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="rounded-3xl bg-gradient-to-r from-slate-900 via-slate-800 to-brand-900 text-white p-7 sm:p-10 shadow-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div class="space-y-2 max-w-2xl">
+            <span class="inline-block px-3 py-1 rounded-full bg-brand-500/20 border border-brand-400/40 text-amber-300 text-xs font-bold">PENAWARAN TERBATAS</span>
+            <h2 id="promo-title" data-editable="promo_judul" class="text-2xl sm:text-3xl font-black">Promo Spesial Cash & Kredit Bulan Ini!</h2>
+            <p id="promo-desc" data-editable="promo_deskripsi" class="text-slate-300 text-sm sm:text-base">Dapatkan potongan harga khusus, bebas biaya admin tertentu, serta gratis poles bodi & salon interior untuk setiap pembelian unit bulan ini.</p>
+          </div>
+          <button onclick="openWaDirect('Halo, saya ingin klaim Promo Spesial Bulan Ini di Kaysan RD Mobilindo.')" class="px-6 py-3.5 rounded-xl bg-brand-500 hover:bg-brand-400 text-slate-950 font-black text-sm shadow-lg shrink-0 transition inline-flex items-center gap-2">
+            <i class="fa-brands fa-whatsapp text-lg"></i> Klaim Promo Sekarang
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SIMULASI KREDIT LEASING REALISTIS -->
+    <section id="sec-simulasi" data-section-id="simulasi" class="py-14 bg-white dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-4xl mx-auto px-4">
+        <div class="text-center mb-8">
+          <h2 data-editable="sim_heading" class="text-2xl sm:text-3xl font-black">Kalkulator Simulasi Kredit</h2>
+          <p data-editable="sim_sub" class="text-sm text-slate-500 dark:text-slate-400 mt-1">Hitung estimasi TDP dan angsuran bulanan secara transparan.</p>
+        </div>
+        <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm grid md:grid-cols-2 gap-6">
+          <div class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold mb-1.5">Pilih Unit Mobil</label>
+              <select id="sim-car-select" onchange="onSimCarChange()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm font-medium"></select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold mb-1.5">Harga Mobil (Rp)</label>
+              <input id="sim-price" type="number" oninput="calculateCredit()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm font-bold" />
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold mb-1.5">DP (%)</label>
+                <select id="sim-dp-pct" onchange="calculateCredit()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm font-semibold">
+                  <option value="15">15%</option>
+                  <option value="20" selected>20%</option>
+                  <option value="25">25%</option>
+                  <option value="30">30%</option>
+                  <option value="40">40%</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold mb-1.5">Tenor</label>
+                <select id="sim-tenor" onchange="calculateCredit()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm font-semibold">
+                  <option value="1">1 Tahun (12 bln)</option>
+                  <option value="2">2 Tahun (24 bln)</option>
+                  <option value="3">3 Tahun (36 bln)</option>
+                  <option value="4" selected>4 Tahun (48 bln)</option>
+                  <option value="5">5 Tahun (60 bln)</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold mb-1.5">Pilihan Asuransi</label>
+              <select id="sim-ins" onchange="calculateCredit()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm font-semibold">
+                <option value="tlo" selected>TLO (Total Loss Only)</option>
+                <option value="kombinasi">Kombinasi (1 Thn Allrisk + TLO)</option>
+                <option value="allrisk">Allrisk Full Tenor</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-slate-900 text-white p-6 flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="text-xs font-bold text-amber-400 uppercase tracking-wider">Hasil Estimasi Leasing</div>
+              <div>
+                <div class="text-xs text-slate-400">Estimasi Total DP (TDP)</div>
+                <div id="sim-result-tdp" class="text-2xl sm:text-3xl font-black text-white mt-0.5">Rp 0</div>
+              </div>
+              <div class="border-t border-slate-800 pt-4">
+                <div class="text-xs text-slate-400">Estimasi Angsuran / Bulan</div>
+                <div id="sim-result-installment" class="text-2xl sm:text-3xl font-black text-amber-400 mt-0.5">Rp 0</div>
+              </div>
+              <p class="text-[11px] text-slate-400 leading-relaxed">*Sudah termasuk estimasi biaya administrasi, fidusia, provisi, dan asuransi. Hitungan final menyesuaikan leasing & domisili.</p>
+            </div>
+            <button onclick="sendSimToWa()" class="mt-5 w-full py-3 rounded-xl bg-brand-500 hover:bg-brand-400 text-slate-950 font-black text-sm transition inline-flex items-center justify-center gap-2">
+              <i class="fa-brands fa-whatsapp text-base"></i> Kirim Simulasi ke WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. ALUR TRANSAKSI 4 LANGKAH -->
+    <section data-section-id="steps" class="py-14">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 data-editable="steps_heading" class="text-2xl sm:text-3xl font-black text-center mb-10">4 Langkah Mudah Beli Mobil Bekas</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <div class="text-3xl font-black text-brand-500/40 mb-2">01</div>
+            <h3 data-editable="step_1_t" class="font-bold mb-1">Pilih Unit di Katalog</h3>
+            <p data-editable="step_1_d" class="text-xs text-slate-500 dark:text-slate-400">Bandingkan unit, foto, tahun, kilometer, dan estimasi cicilan.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <div class="text-3xl font-black text-brand-500/40 mb-2">02</div>
+            <h3 data-editable="step_2_t" class="font-bold mb-1">Jadwalkan Cek & Test Drive</h3>
+            <p data-editable="step_2_d" class="text-xs text-slate-500 dark:text-slate-400">Datang ke showroom atau bawa mekanik/jasa inspeksi kepercayaan Anda.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <div class="text-3xl font-black text-brand-500/40 mb-2">03</div>
+            <h3 data-editable="step_3_t" class="font-bold mb-1">Proses Cash atau Kredit</h3>
+            <p data-editable="step_3_d" class="text-xs text-slate-500 dark:text-slate-400">Pembayaran transparan, kredit dibantu penuh hingga persetujuan leasing.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <div class="text-3xl font-black text-brand-500/40 mb-2">04</div>
+            <h3 data-editable="step_4_t" class="font-bold mb-1">Serah Terima Unit</h3>
+            <p data-editable="step_4_d" class="text-xs text-slate-500 dark:text-slate-400">Mobil siap dibawa pulang atau diantar langsung ke rumah Anda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. TESTIMONI PELANGGAN (SEAMLESS MARQUEE) -->
+    <section id="sec-testimoni" data-section-id="testimoni" class="py-14 bg-white dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-4 mb-8 text-center">
+        <h2 data-editable="testi_heading" class="text-2xl sm:text-3xl font-black">Kata Pembeli Kaysan RD Mobilindo</h2>
+      </div>
+      <div class="marquee-wrapper">
+        <div id="testimoni-track" class="marquee-track px-4"></div>
+      </div>
+    </section>
+
+    <!-- 11. GALERI SERAH TERIMA (DELIVERY) -->
+    <section data-section-id="delivery" class="py-14">
+      <div class="max-w-7xl mx-auto px-4 mb-8 text-center">
+        <h2 data-editable="delivery_heading" class="text-2xl sm:text-3xl font-black">Galeri Serah Terima Unit</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">Klik foto untuk memperbesar.</p>
+      </div>
+      <div class="marquee-wrapper">
+        <div id="delivery-track" class="marquee-track px-4"></div>
+      </div>
+    </section>
+
+    <!-- 12. FAQ ACCORDION -->
+    <section data-section-id="faq" class="py-14 bg-white dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-3xl mx-auto px-4">
+        <h2 data-editable="faq_heading" class="text-2xl sm:text-3xl font-black text-center mb-8">Pertanyaan Umum (FAQ)</h2>
+        <div id="faq-list" class="space-y-3"></div>
+      </div>
+    </section>
+
+    <!-- 13. LOKASI SHOWROOM (TANPA IFRAME MAPS) -->
+    <section id="sec-location" data-section-id="location" class="py-14">
+      <div class="max-w-5xl mx-auto px-4">
+        <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-7 sm:p-10 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="flex items-start gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 flex items-center justify-center text-2xl shrink-0">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <h2 id="loc-dealer-name" class="text-xl sm:text-2xl font-black">Kaysan RD Mobilindo</h2>
+              <p id="loc-address" class="text-sm text-slate-600 dark:text-slate-300 mt-1">Showroom Kaysan RD Mobilindo, Jakarta & Tangerang</p>
+              <p id="loc-hours" class="text-xs font-semibold text-brand-600 mt-2"><i class="fa-regular fa-clock mr-1"></i> Senin - Minggu: 08.30 - 18.00 WIB</p>
+            </div>
+          </div>
+          <button onclick="openWaDirect('Halo, boleh minta share lokasi Google Maps showroom Kaysan RD Mobilindo? Saya berencana cek unit.')" class="px-5 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow shrink-0 inline-flex items-center gap-2 transition">
+            <i class="fa-brands fa-whatsapp text-base"></i> Minta Share Lokasi Via WhatsApp
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. FORM BOOKING TEST DRIVE / CEK UNIT -->
+    <section id="sec-form" data-section-id="form" class="py-14 bg-slate-100 dark:bg-slate-900/70 border-t border-slate-200 dark:border-slate-800">
+      <div class="max-w-2xl mx-auto px-4">
+        <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-lg">
+          <div class="text-center mb-6">
+            <h2 data-editable="form_heading" class="text-2xl font-black">Booking Cek Unit / Test Drive</h2>
+            <p data-editable="form_sub" class="text-xs sm:text-sm text-slate-500 mt-1">Isi data singkat di bawah, tim kami segera menghubungi Anda via WhatsApp.</p>
+          </div>
+          <form onsubmit="submitBookingForm(event)" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold mb-1">Nama Lengkap *</label>
+                <input id="f-nama" required type="text" placeholder="Contoh: Budi Santoso" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold mb-1">No. WhatsApp *</label>
+                <input id="f-wa" required type="tel" placeholder="0812xxxxxxxx" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold mb-1">Pilihan Mobil</label>
+              <select id="f-mobil" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm"></select>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold mb-1">Rencana Cek Unit</label>
+                <select id="f-lokasi" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm">
+                  <option value="Datang ke Showroom">Datang ke Showroom</option>
+                  <option value="Home Test Drive / Cek di Rumah">Home Test Drive / Cek di Rumah</option>
+                  <option value="Konsultasi Online Dulu">Konsultasi Online Dulu</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold mb-1">Domisili / Kota *</label>
+                <input id="f-domisili" required type="text" placeholder="Contoh: Tangerang / Jakarta Selatan" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold mb-1">Catatan Tambahan</label>
+              <textarea id="f-catatan" rows="2" placeholder="Misal: Rencana kredit DP 30jt / mau tukar tambah..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm"></textarea>
+            </div>
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-black text-sm shadow-lg transition inline-flex items-center justify-center gap-2">
+              <i class="fa-brands fa-whatsapp text-base"></i> Kirim Jadwal via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-800 text-center text-xs px-4">
+    <div id="footer-copy" class="font-semibold text-slate-300">© 2026 Kaysan RD Mobilindo. All rights reserved.</div>
+    <div id="footer-sales-info" class="mt-1 text-slate-500">Sales Resmi: Admin Kaysan RD</div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <button id="floating-wa" onclick="openWaDirect('Halo, saya tertarik dengan unit mobil bekas di Kaysan RD Mobilindo.')" aria-label="Chat WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-2xl flex items-center justify-center text-2xl transition transform hover:scale-105">
+    <i class="fa-brands fa-whatsapp"></i>
+  </button>
+
+  <!-- MODAL DETAIL MOBIL (MULTI-FOTO GALLERY) -->
+  <div id="car-detail-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-3xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-slate-200 dark:border-slate-800">
+      <div class="sticky top-0 z-10 bg-white/95 dark:bg-slate-900/95 px-5 py-3.5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <h3 id="modal-car-title" class="font-black text-base sm:text-lg truncate pr-4">Detail Unit</h3>
+        <button onclick="closeCarModal()" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="p-5 space-y-5">
+        <!-- Main Photo -->
+        <div class="relative rounded-xl overflow-hidden bg-slate-900 aspect-[16/10]">
+          <img id="modal-main-photo" src="" alt="Foto Unit" class="w-full h-full object-cover" />
+          <span id="modal-status-badge" class="absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-extrabold text-white shadow"></span>
+        </div>
+        <!-- Multi-Photo Thumbnails -->
+        <div id="modal-thumbs" class="flex gap-2 overflow-x-auto pb-1"></div>
+
+        <!-- Price & Quick Specs -->
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-800 pb-4">
+          <div>
+            <div class="text-xs text-slate-500">Harga Cash / Kredit</div>
+            <div id="modal-car-price" class="text-2xl sm:text-3xl font-black text-brand-600">Rp 0</div>
+          </div>
+          <div class="flex gap-2">
+            <button id="modal-sim-btn" class="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 font-bold text-xs sm:text-sm">Hitung Kredit</button>
+            <button id="modal-wa-btn" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs sm:text-sm inline-flex items-center gap-1.5"><i class="fa-brands fa-whatsapp"></i> Tanya Unit Ini</button>
+          </div>
+        </div>
+
+        <!-- Used Car Key Grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70"><span class="text-slate-500 block">Tahun</span><strong id="modal-tahun">-</strong></div>
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70"><span class="text-slate-500 block">Transmisi</span><strong id="modal-transmisi">-</strong></div>
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70"><span class="text-slate-500 block">Kilometer</span><strong id="modal-km">-</strong></div>
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70"><span class="text-slate-500 block">Pajak</span><strong id="modal-pajak">-</strong></div>
+        </div>
+
+        <div class="space-y-2 text-sm">
+          <div><span class="font-bold text-xs uppercase text-slate-500">Warna & Kategori:</span> <span id="modal-warna-kat" class="font-semibold"></span></div>
+          <div><span class="font-bold text-xs uppercase text-slate-500 block mb-1">Spesifikasi Utama:</span><p id="modal-specs" class="text-slate-600 dark:text-slate-300"></p></div>
+          <div><span class="font-bold text-xs uppercase text-slate-500 block mb-1">Keterangan Kondisi:</span><p id="modal-desc" class="text-slate-600 dark:text-slate-300 leading-relaxed"></p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX DELIVERY -->
+  <div id="lightbox-modal" onclick="this.classList.add('hidden')" class="hidden fixed inset-0 z-50 bg-black/90 flex flex-col items-center justify-center p-4">
+    <img id="lightbox-img" src="" class="max-h-[80vh] max-w-full rounded-xl shadow-2xl" />
+    <p id="lightbox-caption" class="text-white text-sm font-semibold mt-3 text-center"></p>
+  </div>
+
+  <!-- MODAL LOGIN PIN (2 LEVEL: ADMIN UTAMA / SALES DOMAIN) -->
+  <div id="pin-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-slate-200 dark:border-slate-800">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-black text-lg">Login Visual Live Editor</h3>
+        <button onclick="document.getElementById('pin-modal').classList.add('hidden')" class="text-slate-400 hover:text-slate-600"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <p class="text-xs text-slate-500 mb-4">Masukkan <strong>PIN Admin Utama</strong> (kontrol stok pusat + semua domain) atau <strong>PIN Sales</strong> (edit teks & profil domain ini).</p>
+      <input id="pin-input" type="password" inputmode="numeric" placeholder="Masukkan PIN..." class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-center text-lg font-bold tracking-widest mb-3" />
+      <div id="pin-error" class="hidden text-xs text-rose-500 font-semibold text-center mb-3"></div>
+      <button id="btn-submit-pin" onclick="submitPinLogin()" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm">Masuk Editor</button>
+    </div>
+  </div>
+
+  <!-- MODAL VISUAL LIVE EDITOR CMS (HYBRID CLOUD SYNC) -->
+  <div id="cms-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-5xl w-full max-h-[94vh] flex flex-col shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden">
+      <!-- CMS Header -->
+      <div class="px-5 py-3.5 bg-slate-900 text-white flex items-center justify-between gap-2 shrink-0">
+        <div class="flex items-center gap-2 min-w-0">
+          <i class="fa-solid fa-cloud text-amber-400"></i>
+          <div class="min-w-0">
+            <div class="font-black text-sm sm:text-base truncate">Visual Live Editor Hybrid</div>
+            <div class="text-[11px] text-slate-300 flex items-center gap-2">
+              <span id="cms-role-badge" class="px-2 py-0.5 rounded bg-brand-600 text-white font-bold">ADMIN</span>
+              <span id="cms-domain-label" class="truncate"></span>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button onclick="logoutAdmin()" class="px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-500 text-white text-xs font-bold">Keluar Admin</button>
+          <button onclick="closeCmsModal()" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+      </div>
+
+      <!-- CMS Tabs -->
+      <div class="px-4 py-2.5 bg-slate-100 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 flex flex-wrap gap-1.5 shrink-0 text-xs font-bold">
+        <button onclick="switchCmsTab(1)" data-tab-btn="1" class="cms-tab-btn px-3 py-1.5 rounded-lg bg-brand-600 text-white">1. Profil & Layout</button>
+        <button onclick="switchCmsTab(2)" data-tab-btn="2" id="tab-btn-cars" class="cms-tab-btn px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800">2. Stok Pusat (30+)</button>
+        <button onclick="switchCmsTab(3)" data-tab-btn="3" class="cms-tab-btn px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800">3. Teks & PIN</button>
+        <button onclick="switchCmsTab(4)" data-tab-btn="4" class="cms-tab-btn px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800">4. Slide Banner</button>
+        <button onclick="switchCmsTab(5)" data-tab-btn="5" class="cms-tab-btn px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800">5. Video YouTube</button>
+        <button onclick="switchCmsTab(6)" data-tab-btn="6" class="cms-tab-btn px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800">6. Foto Delivery</button>
+        <button onclick="switchCmsTab(7)" data-tab-btn="7" id="tab-btn-sales" class="cms-tab-btn px-3 py-1.5 rounded-lg bg-emerald-600 text-white">7. Multi-Domain Sales</button>
+      </div>
+
+      <!-- CMS Body -->
+      <div class="p-5 overflow-y-auto flex-1 space-y-6 text-sm">
+
+        <!-- TAB 1: PROFIL & LAYOUT PER DOMAIN -->
+        <div id="cms-tab-1" class="cms-tab-pane space-y-5">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div><label class="block text-xs font-bold mb-1">Nama Showroom / Dealer</label><input id="ed-dealer" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-950" /></div>
+            <div><label class="block text-xs font-bold mb-1">Nama Sales (Domain Ini)</label><input id="ed-sales" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-950" /></div>
+            <div><label class="block text-xs font-bold mb-1">No. WhatsApp (Domain Ini)</label><input id="ed-wa" placeholder="0812xxx / 62812xxx" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-950" /></div>
+            <div><label class="block text-xs font-bold mb-1">Jam Operasional</label><input id="ed-hours" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-950" /></div>
+            <div class="sm:col-span-2"><label class="block text-xs font-bold mb-1">Alamat Showroom</label><input id="ed-address" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-950" /></div>
+            <div class="sm:col-span-2"><label class="block text-xs font-bold mb-1">Teks Berjalan (Running Info)</label><input id="ed-running" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-950" /></div>
+            <div><label class="block text-xs font-bold mb-1">Judul Banner Promo</label><input id="ed-promo-t" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-950" /></div>
+            <div><label class="block text-xs font-bold mb-1">Deskripsi Promo</label><input id="ed-promo-d" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-950" /></div>
+          </div>
+
+          <!-- Tracking -->
+          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 grid sm:grid-cols-3 gap-3">
+            <div><label class="block text-xs font-bold mb-1">Meta Pixel ID</label><input id="ed-pixel" placeholder="Opsional" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-xs" /></div>
+            <div><label class="block text-xs font-bold mb-1">GTM ID</label><input id="ed-gtm" placeholder="GTM-XXXX" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-xs" /></div>
+            <div><label class="block text-xs font-bold mb-1">GA4 / Google Ads ID</label><input id="ed-ga4" placeholder="G-XXXX" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-xs" /></div>
+          </div>
+
+          <!-- Upload Logo & Hero ke Google Drive -->
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 space-y-2">
+              <label class="block text-xs font-bold">Logo Showroom (Upload ke Drive / URL)</label>
+              <input id="ed-logo-url" placeholder="https://..." class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-950 text-xs" />
+              <input type="file" accept="image/*" onchange="uploadSingleImageToDrive(this, 'ed-logo-url')" class="text-xs w-full" />
+            </div>
+            <div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 space-y-2">
+              <label class="block text-xs font-bold">Gambar Hero Utama (Upload ke Drive / URL)</label>
+              <input id="ed-hero-url" placeholder="https://..." class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-950 text-xs" />
+              <input type="file" accept="image/*" onchange="uploadSingleImageToDrive(this, 'ed-hero-url')" class="text-xs w-full" />
+            </div>
+          </div>
+
+          <button onclick="saveSiteProfileToServer()" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-black text-sm shadow">
+            <i class="fa-solid fa-cloud-arrow-up mr-1.5"></i> Terapkan & Simpan Profil ke Server
+          </button>
+
+          <!-- Urutan & Visibilitas 14 Section -->
+          <div class="border-t border-slate-200 dark:border-slate-800 pt-4">
+            <h4 class="font-bold text-sm mb-2">Urutan & Visibilitas 14 Section</h4>
+            <div id="cms-sections-list" class="space-y-2"></div>
+          </div>
+        </div>
+
+        <!-- TAB 2: KELOLA STOK MOBIL PUSAT (KHUSUS ADMIN UTAMA) -->
+        <div id="cms-tab-2" class="cms-tab-pane hidden space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 p-3.5 rounded-xl">
+            <div class="text-xs">
+              <strong class="text-amber-700 dark:text-amber-400">Stok Pusat Multi-Domain:</strong> Setiap perubahan di sini otomatis sinkron ke <strong>seluruh domain sales</strong>.
+            </div>
+            <div class="flex gap-2">
+              <button onclick="openCarEditorForm(-1)" class="px-3.5 py-2 rounded-lg bg-slate-900 dark:bg-brand-600 text-white text-xs font-bold">+ Tambah Unit Baru</button>
+              <button onclick="saveCarsToServer()" class="px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold"><i class="fa-solid fa-cloud-arrow-up mr-1"></i> Simpan Stok ke Semua Domain</button>
+            </div>
+          </div>
+
+          <!-- Form Editor Mobil (Muncul di Atas Daftar) -->
+          <div id="car-editor-box" class="hidden p-5 rounded-2xl bg-slate-50 dark:bg-slate-950 border-2 border-brand-500 space-y-4">
+            <div class="flex items-center justify-between">
+              <h4 id="car-editor-heading" class="font-black text-base">Tambah Unit Mobil</h4>
+              <button onclick="closeCarEditorForm()" class="text-xs text-slate-500 hover:text-rose-500 font-bold">Batal</button>
+            </div>
+            <input type="hidden" id="ce-idx" value="-1" />
+            <div class="grid sm:grid-cols-3 gap-3">
+              <div class="sm:col-span-2"><label class="block text-xs font-bold mb-1">Nama Mobil *</label><input id="ce-nama" placeholder="Contoh: Toyota Avanza 1.5 G CVT" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm" /></div>
+              <div><label class="block text-xs font-bold mb-1">Harga (Angka Rupiah) *</label><input id="ce-harga" type="number" placeholder="208000000" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm" /></div>
+              <div>
+                <label class="block text-xs font-bold mb-1">Kategori</label>
+                <select id="ce-kategori" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm">
+                  <option>MPV</option><option>SUV</option><option>City Car</option><option>Sedan</option><option>Pick Up</option><option>Lainnya</option>
+                </select>
+              </div>
+              <div><label class="block text-xs font-bold mb-1">Tahun</label><input id="ce-tahun" placeholder="2022" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm" /></div>
+              <div>
+                <label class="block text-xs font-bold mb-1">Transmisi</label>
+                <select id="ce-transmisi" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm">
+                  <option>Automatic (CVT)</option><option>Automatic</option><option>Manual (MT)</option>
+                </select>
+              </div>
+              <div><label class="block text-xs font-bold mb-1">Kilometer (KM)</label><input id="ce-km" placeholder="32.000 km" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm" /></div>
+              <div><label class="block text-xs font-bold mb-1">Status Pajak</label><input id="ce-pajak" placeholder="Panjang (08/2027)" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm" /></div>
+              <div><label class="block text-xs font-bold mb-1">Warna Unit</label><input id="ce-warna" placeholder="Putih Mutiara" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm" /></div>
+              <div>
+                <label class="block text-xs font-bold mb-1">Status Stok</label>
+                <select id="ce-status" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm font-bold">
+                  <option value="READY">READY</option>
+                  <option value="BOOKED">BOOKED</option>
+                  <option value="TERJUAL">TERJUAL</option>
+                </select>
+              </div>
+              <div class="sm:col-span-2"><label class="block text-xs font-bold mb-1">Badge Unggulan (Opsional)</label><input id="ce-badge" placeholder="Contoh: Low KM / DP Ringan" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm" /></div>
+              <div class="sm:col-span-3"><label class="block text-xs font-bold mb-1">Spesifikasi Singkat</label><input id="ce-spesifikasi" placeholder="1.5L • Keyless • Kamera Mundur..." class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm" /></div>
+              <div class="sm:col-span-3"><label class="block text-xs font-bold mb-1">Deskripsi Kondisi</label><textarea id="ce-deskripsi" rows="2" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm"></textarea></div>
+            </div>
+
+            <!-- Multi-Foto Uploader ke Google Drive -->
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <label class="text-xs font-bold">Galeri Foto Unit (Bisa Banyak Foto: Depan, Belakang, Interior, Mesin)</label>
+                <label class="px-3 py-1.5 rounded-lg bg-brand-600 text-white text-xs font-bold cursor-pointer hover:bg-brand-700">
+                  <i class="fa-solid fa-camera mr-1"></i> Upload Foto dari HP (Ke Drive)
+                  <input type="file" accept="image/*" multiple onchange="uploadCarPhotosToDrive(this)" class="hidden" />
+                </label>
+              </div>
+              <div class="flex gap-2">
+                <input id="ce-photo-url-add" placeholder="Atau tempel link URL foto di sini..." class="flex-1 px-3 py-1.5 rounded-lg border dark:border-slate-700 dark:bg-slate-950 text-xs" />
+                <button type="button" onclick="addCarPhotoByUrl()" class="px-3 py-1.5 rounded-lg bg-slate-800 text-white text-xs font-bold">Tambah URL</button>
+              </div>
+              <div id="ce-photos-preview" class="flex flex-wrap gap-2.5"></div>
+            </div>
+
+            <div class="flex justify-end gap-2">
+              <button type="button" onclick="closeCarEditorForm()" class="px-4 py-2 rounded-lg bg-slate-200 dark:bg-slate-800 text-xs font-bold">Batal</button>
+              <button type="button" onclick="commitCarEditorForm()" class="px-5 py-2 rounded-lg bg-brand-600 text-white text-xs font-bold">Simpan ke Daftar (Lalu Klik Simpan Stok)</button>
+            </div>
+          </div>
+
+          <!-- Daftar Unit Ringkas -->
+          <div id="cms-cars-list" class="space-y-2"></div>
+        </div>
+
+        <!-- TAB 3: EDIT TEKS INLINE & PIN -->
+        <div id="cms-tab-3" class="cms-tab-pane hidden space-y-6">
+          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h4 class="font-bold text-base">Mode Klik-untuk-Edit Teks (Per Domain)</h4>
+              <p class="text-xs text-slate-500 mt-1">Aktifkan mode ini untuk mengedit judul, subjudul, keunggulan, dan FAQ langsung di halaman website domain ini.</p>
+            </div>
+            <button onclick="closeCmsModal(); toggleInlineEdit(true);" class="px-5 py-2.5 rounded-xl bg-brand-600 text-white font-bold text-xs shrink-0">Aktifkan Mode Edit Teks</button>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-3 max-w-md">
+            <h4 class="font-bold text-base">Ubah PIN Login (<span id="pin-role-text">Admin</span>)</h4>
+            <input id="ed-new-pin" type="password" placeholder="Masukkan PIN baru (min. 4 angka)" class="w-full px-3.5 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-sm" />
+            <button onclick="changePinOnServer()" class="px-5 py-2.5 rounded-xl bg-slate-900 dark:bg-brand-600 text-white font-bold text-xs">Simpan PIN Baru</button>
+          </div>
+        </div>
+
+        <!-- TAB 4: SLIDE BANNER -->
+        <div id="cms-tab-4" class="cms-tab-pane hidden space-y-4">
+          <div class="flex justify-between items-center">
+            <h4 class="font-bold">Kelola Slide Banner Promo (Domain Ini)</h4>
+            <div class="flex gap-2">
+              <button onclick="addSlideItem()" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold">+ Tambah Slide</button>
+              <button onclick="saveSiteProfileToServer()" class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-bold">Simpan ke Server</button>
+            </div>
+          </div>
+          <div id="cms-slides-list" class="space-y-3"></div>
+        </div>
+
+        <!-- TAB 5: VIDEO YOUTUBE -->
+        <div id="cms-tab-5" class="cms-tab-pane hidden space-y-4 max-w-xl">
+          <h4 class="font-bold">Video YouTube Showroom (Domain Ini)</h4>
+          <p class="text-xs text-slate-500">Tempel link YouTube (kosongkan jika ingin menyembunyikan section video).</p>
+          <input id="ed-youtube" placeholder="https://www.youtube.com/watch?v=..." class="w-full px-3.5 py-2.5 rounded-lg border dark:border-slate-700 dark:bg-slate-950 text-sm" />
+          <button onclick="saveSiteProfileToServer()" class="px-5 py-2.5 rounded-xl bg-brand-600 text-white font-bold text-xs">Simpan Video ke Server</button>
+        </div>
+
+        <!-- TAB 6: FOTO DELIVERY -->
+        <div id="cms-tab-6" class="cms-tab-pane hidden space-y-4">
+          <div class="flex justify-between items-center">
+            <h4 class="font-bold">Galeri Serah Terima Unit (Domain Ini)</h4>
+            <div class="flex gap-2">
+              <button onclick="addDeliveryItem()" class="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold">+ Tambah Foto</button>
+              <button onclick="saveSiteProfileToServer()" class="px-3 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-bold">Simpan ke Server</button>
+            </div>
+          </div>
+          <div id="cms-delivery-list" class="space-y-3"></div>
+        </div>
+
+        <!-- TAB 7: KELOLA MULTI-DOMAIN SALES (KHUSUS ADMIN UTAMA) -->
+        <div id="cms-tab-7" class="cms-tab-pane hidden space-y-5">
+          <div class="p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 text-xs">
+            <strong>Multi-Domain Sales:</strong> Tambahkan domain Vercel baru di sini setiap kali ada penambahan sales. Stok mobil otomatis sinkron, sedangkan Nama Sales, Nomor WA, dan Teks tetap terpisah per domain.
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 grid sm:grid-cols-2 lg:grid-cols-5 gap-3 items-end">
+            <div><label class="block text-xs font-bold mb-1">Domain (tanpa https://)</label><input id="ms-domain" placeholder="kaysan-budi.vercel.app" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-xs" /></div>
+            <div><label class="block text-xs font-bold mb-1">Nama Dealer</label><input id="ms-dealer" value="Kaysan RD Mobilindo" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-xs" /></div>
+            <div><label class="block text-xs font-bold mb-1">Nama Sales</label><input id="ms-sales" placeholder="Budi" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-xs" /></div>
+            <div><label class="block text-xs font-bold mb-1">No. WhatsApp</label><input id="ms-wa" placeholder="0812xxxxxxxx" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-xs" /></div>
+            <div class="flex gap-2">
+              <div class="flex-1"><label class="block text-xs font-bold mb-1">PIN Sales</label><input id="ms-pin" value="5678" class="w-full px-3 py-2 rounded-lg border dark:border-slate-700 dark:bg-slate-900 text-xs" /></div>
+              <button onclick="saveMultiSalesDomain()" class="px-3.5 py-2 rounded-lg bg-emerald-600 text-white text-xs font-bold h-[34px]">Simpan</button>
+            </div>
+          </div>
+
+          <div id="cms-sales-domains-list" class="space-y-2"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast-box" class="hidden fixed top-20 right-4 z-[60] bg-slate-900 text-white px-4 py-3 rounded-xl shadow-2xl border border-slate-700 text-xs font-bold flex items-center gap-2"></div>
+
+  <script>
+    /**
+     * =====================================================================
+     * KONFIGURASI UTAMA: TEMPEL URL WEB APP GOOGLE APPS SCRIPT DI BAWAH INI
+     * =====================================================================
+     */
+    const GAS_API_URL = "https://script.google.com/macros/s/AKfycbwrUHr1eQp4lWq3ZCeujRqkqhVCIas99uApzdaH99WezJC44AoqV9MbTgTglnk8bpvuOw/exec";
+
+    const CURRENT_DOMAIN = (window.location.hostname || 'default').replace(/^www\./, '').toLowerCase();
+    const CACHE_KEY = 'kaysan_hybrid_cache_v1_' + CURRENT_DOMAIN;
+    const INITIAL_LOAD_COUNT = 8;
+
+    let appState = {
+      site: {
+        domain: CURRENT_DOMAIN,
+        nama_dealer: 'Kaysan RD Mobilindo',
+        nama_sales: 'Admin Kaysan RD',
+        no_wa: '6281234567890',
+        jam_operasional: 'Senin - Minggu: 08.30 - 18.00 WIB',
+        alamat: 'Showroom Kaysan RD Mobilindo, Jakarta & Tangerang',
+        running_text: '🔥 PROMO BULAN INI: DP Mulai 15% • Garansi Mesin & Transmisi 1 Tahun • Bebas Tabrak & Banjir • Terima Tukar Tambah Harga Tinggi!',
+        promo_judul: 'Promo Spesial Cash & Kredit Bulan Ini!',
+        promo_deskripsi: 'Dapatkan potongan harga khusus serta gratis poles bodi & salon interior untuk setiap pembelian unit bulan ini.',
+        hero_badge: 'SHOWROOM MOBIL BEKAS BERGARANSI',
+        hero_judul: 'Temukan Mobil Bekas Berkualitas, Transparan & Siap Pakai',
+        hero_subjudul: 'Setiap unit di Kaysan RD Mobilindo telah melewati inspeksi menyeluruh 160 titik, bebas tabrak, bebas banjir, kilometer asli, dan dokumen lengkap.',
+        hero_image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80',
+        logo_image: '',
+        meta_pixel: '', gtm_id: '', ga4_id: '',
+        slides: [
+          { badge: 'GARANSI 1 TAHUN', title: 'Mobil Bekas Berkualitas Lulus Inspeksi 160 Titik', subtitle: 'Bebas tabrak, bebas banjir, kilometer asli, dan dokumen resmi terjamin.', image: 'https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1400&q=80' },
+          { badge: 'PROMO KREDIT RINGAN', title: 'DP Mulai 15% • Proses Cepat & Dibantu Sampai Approve', subtitle: 'Kerja sama leasing resmi terpercaya dengan tenor fleksibel hingga 5 tahun.', image: 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=1400&q=80' }
+        ],
+        youtube_url: '',
+        delivery: [
+          { caption: 'Serah Terima Avanza G 2022 - Bpk. Hendra', image: 'https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=800&q=80' },
+          { caption: 'Serah Terima Brio RS 2021 - Ibu Rina', image: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80' }
+        ],
+        section_order: ['running','hero','slide','video','advantages','katalog','promo','simulasi','steps','testimoni','delivery','faq','location','form'],
+        section_visibility: {},
+        inline_texts: {}
+      },
+      cars: [
+        {
+          id: 'demo-1', nama: 'Toyota Avanza 1.5 G CVT', kategori: 'MPV', tahun: '2022', transmisi: 'Automatic (CVT)',
+          km: '32.000 km', pajak: 'Panjang (08/2027)', warna: 'Putih Mutiara', harga: 208000000, status: 'READY',
+          badge: 'Best Seller', spesifikasi: '1.5L Dual VVT-i • 7 Seater • Keyless • Kamera Mundur',
+          deskripsi: 'Tangan pertama, service record resmi, bebas tabrak & banjir.',
+          fotos: ['https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=900&q=80']
+        },
+        {
+          id: 'demo-2', nama: 'Honda Brio RS CVT', kategori: 'City Car', tahun: '2021', transmisi: 'Automatic (CVT)',
+          km: '28.500 km', pajak: 'Panjang (05/2027)', warna: 'Kuning Carnival', harga: 174000000, status: 'READY',
+          badge: 'Unit Istimewa', spesifikasi: '1.2L i-VTEC • Velg 15 Inch RS • Sensor Parkir',
+          deskripsi: 'Bodi mulus orisinil, kaki-kaki senyap, sangat irit BBM.',
+          fotos: ['https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80']
+        }
+      ]
+    };
+
+    let activeCategory = 'ALL';
+    let visibleCatalogLimit = INITIAL_LOAD_COUNT;
+    let currentSlideIdx = 0;
+    let slideTimer = null;
+    let authSession = { loggedIn: false, role: null, pin: '' };
+    let tempCarPhotos = [];
+
+    const TESTIMONIALS = [
+      { name: 'Bpk. Hendra Wijaya', city: 'Jakarta Selatan', text: 'Unit Avanza-nya benar-benar mulus sesuai foto. Bawa inspektor sendiri pun lolos semua, proses kredit cepat cuma 2 hari langsung bawa pulang.' },
+      { name: 'Ibu Rina Kusuma', city: 'Tangerang', text: 'Pelayanan ramah dan jujur soal kondisi mobil. Pajak panjang, dokumen BPKB asli, dan dapat bonus salon mobil. Sangat puas!' },
+      { name: 'Bpk. Dimas Pratama', city: 'Bekasi', text: 'Tukar tambah mobil lama saya dihargai sangat bagus. Xpander yang saya ambil mesinnya halus banget dan masih garansi.' },
+      { name: 'Ibu Siska Amelia', city: 'Depok', text: 'Pertama kali beli mobil bekas sempat ragu, tapi di Kaysan RD Mobilindo semua transparan. Recommended showroom!' }
+    ];
+
+    const FAQS = [
+      { q: 'Apakah boleh membawa mekanik atau jasa inspeksi sendiri?', a: 'Sangat boleh! Kami terbuka 100% jika Anda ingin membawa mekanik pribadi atau jasa inspeksi independen saat cek unit.' },
+      { q: 'Apakah unit dijamin bebas tabrak dan banjir?', a: 'Ya, seluruh unit yang dijual telah lolos inspeksi 160 titik, bebas tabrak struktur, bebas banjir, dan odometer asli.' },
+      { q: 'Apakah bisa pembelian secara kredit atau tukar tambah?', a: 'Bisa. Kami bekerja sama dengan leasing resmi terpercaya dengan DP mulai 15% serta menerima tukar tambah mobil lama Anda.' },
+      { q: 'Bagaimana keaslian dokumen STNK dan BPKB?', a: 'Semua dokumen telah diverifikasi keabsahannya. Kami juga siap membantu proses perpanjangan pajak maupun balik nama.' }
+    ];
+
+    const SECTION_LABELS = {
+      running: 'Running Text Promo', hero: 'Hero Utama', slide: 'Slide Banner', video: 'Video YouTube',
+      advantages: '4 Keunggulan', katalog: 'Katalog Mobil', promo: 'Banner Promo', simulasi: 'Simulasi Kredit',
+      steps: '4 Langkah Transaksi', testimoni: 'Testimoni', delivery: 'Galeri Serah Terima',
+      faq: 'FAQ Accordion', location: 'Lokasi Showroom', form: 'Form Test Drive'
+    };
+
+    // ==================== HELPERS ====================
+    function isApiConfigured() {
+      return GAS_API_URL && GAS_API_URL.startsWith('https://script.google.com/');
+    }
+
+    function normalizeWa(wa) {
+      let c = String(wa || '').replace(/\D/g, '');
+      if (c.startsWith('0')) c = '62' + c.slice(1);
+      return c || '6281234567890';
+    }
+
+    function formatRp(num) {
+      return 'Rp ' + (Number(num) || 0).toLocaleString('id-ID');
+    }
+
+    function showToast(msg, isError = false) {
+      const box = document.getElementById('toast-box');
+      box.innerHTML = `<i class="fa-solid ${isError ? 'fa-circle-exclamation text-rose-400' : 'fa-circle-check text-emerald-400'}"></i><span>${msg}</span>`;
+      box.classList.remove('hidden');
+      clearTimeout(box._t);
+      box._t = setTimeout(() => box.classList.add('hidden'), 3500);
+    }
+
+    function openWaDirect(text) {
+      const wa = normalizeWa(appState.site.no_wa);
+      window.open(`https://wa.me/${wa}?text=${encodeURIComponent(text)}`, '_blank');
+    }
+
+    function toggleThemeMode() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('kaysan_hybrid_theme', isDark ? 'dark' : 'light');
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    // ==================== DATA SYNC (CLOUD + CACHE) ====================
+    async function initApp() {
+      // 1. Load cepat dari cache localStorage dulu (agar zero-wait)
+      try {
+        const cached = localStorage.getItem(CACHE_KEY);
+        if (cached) {
+          const parsed = JSON.parse(cached);
+          if (parsed.site) appState.site = { ...appState.site, ...parsed.site };
+          if (Array.isArray(parsed.cars)) appState.cars = parsed.cars;
+        }
+      } catch (e) {}
+      renderAll();
+
+      // 2. Tarik data terbaru dari Google Sheets (Background Sync)
+      if (isApiConfigured()) {
+        try {
+          const res = await fetch(`${GAS_API_URL}?domain=${encodeURIComponent(CURRENT_DOMAIN)}`);
+          const data = await res.json();
+          if (data.ok) {
+            appState.site = { ...appState.site, ...data.site };
+            if (Array.isArray(data.cars)) appState.cars = data.cars;
+            localStorage.setItem(CACHE_KEY, JSON.stringify(appState));
+            renderAll();
+          }
+        } catch (err) {
+          console.warn('Gagal sinkronisasi server:', err);
+        }
+      }
+    }
+
+    async function apiPost(payload) {
+      if (!isApiConfigured()) {
+        throw new Error('URL Google Apps Script belum dipasang di GAS_API_URL.');
+      }
+      const res = await fetch(GAS_API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ ...payload, domain: CURRENT_DOMAIN, pin: authSession.pin })
+      });
+      return await res.json();
+    }
+
+    // ==================== RENDER ALL SECTIONS ====================
+    function renderAll() {
+      const s = appState.site;
+      document.title = `${s.nama_dealer} - Showroom Mobil Bekas Berkualitas`;
+      document.getElementById('header-dealer-name').textContent = s.nama_dealer;
+      document.getElementById('loc-dealer-name').textContent = s.nama_dealer;
+      document.getElementById('loc-address').textContent = s.alamat;
+      document.getElementById('loc-hours').innerHTML = `<i class="fa-regular fa-clock mr-1"></i> ${s.jam_operasional}`;
+      document.getElementById('footer-copy').textContent = `© ${new Date().getFullYear()} ${s.nama_dealer}. All rights reserved.`;
+      document.getElementById('footer-sales-info').textContent = `Sales Resmi: ${s.nama_sales}`;
+      document.getElementById('hero-sales-tag').textContent = `Dilayani Langsung oleh ${s.nama_sales}`;
+      document.getElementById('running-text-1').textContent = s.running_text;
+      document.getElementById('running-text-2').textContent = s.running_text;
+      document.getElementById('hero-badge').textContent = s.hero_badge;
+      document.getElementById('hero-title').textContent = s.hero_judul;
+      document.getElementById('hero-subtitle').textContent = s.hero_subjudul;
+      document.getElementById('promo-title').textContent = s.promo_judul;
+      document.getElementById('promo-desc').textContent = s.promo_deskripsi;
+      document.getElementById('hero-stock-count').textContent = appState.cars.length + '+';
+
+      // Logo & Hero Image
+      const logoImg = document.getElementById('header-logo-img');
+      const logoFb = document.getElementById('header-logo-fallback');
+      if (s.logo_image) {
+        logoImg.src = s.logo_image;
+        logoImg.classList.remove('hidden');
+        logoFb.classList.add('hidden');
+      } else {
+        logoImg.classList.add('hidden');
+        logoFb.classList.remove('hidden');
+      }
+      if (s.hero_image) document.getElementById('hero-image-el').src = s.hero_image;
+
+      // Apply Inline Editable Texts
+      if (s.inline_texts && typeof s.inline_texts === 'object') {
+        Object.keys(s.inline_texts).forEach(key => {
+          const el = document.querySelector(`[data-editable="${key}"]`);
+          if (el && s.inline_texts[key]) el.textContent = s.inline_texts[key];
+        });
+      }
+
+      // Section Ordering & Visibility
+      applySectionLayout();
+
+      // Sub-renders
+      renderSlider();
+      renderYoutube();
+      renderCategoryFilters();
+      renderCatalog();
+      renderSimAndFormSelects();
+      renderTestimonials();
+      renderDelivery();
+      renderFaq();
+      injectTracking();
+    }
+
+    function applySectionLayout() {
+      const container = document.getElementById('sortable-sections-container');
+      const order = Array.isArray(appState.site.section_order) && appState.site.section_order.length
+        ? appState.site.section_order
+        : Object.keys(SECTION_LABELS);
+      const vis = appState.site.section_visibility || {};
+
+      order.forEach(id => {
+        const sec = container.querySelector(`section[data-section-id="${id}"]`);
+        if (sec) {
+          container.appendChild(sec);
+          if (vis[id] === false) sec.classList.add('hidden');
+          else if (id !== 'video') sec.classList.remove('hidden');
+        }
+      });
+    }
+
+    // ==================== SLIDER ====================
+    function renderSlider() {
+      const slides = appState.site.slides || [];
+      const wrap = document.getElementById('promo-slider-container');
+      const dots = document.getElementById('promo-slider-dots');
+      if (!slides.length) {
+        wrap.innerHTML = `<div class="w-full h-full flex items-center justify-center text-slate-400 text-sm">Belum ada slide promo</div>`;
+        dots.innerHTML = '';
+        return;
+      }
+      if (currentSlideIdx >= slides.length) currentSlideIdx = 0;
+      const sl = slides[currentSlideIdx];
+      wrap.innerHTML = `
+        <img src="${sl.image || ''}" alt="${sl.title || ''}" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent flex items-end p-5 sm:p-10">
+          <div class="max-w-2xl text-white space-y-1.5">
+            ${sl.badge ? `<span class="inline-block px-2.5 py-0.5 rounded-full bg-brand-500 text-slate-950 text-[10px] sm:text-xs font-black uppercase">${sl.badge}</span>` : ''}
+            <h3 class="text-lg sm:text-3xl font-black leading-snug break-words">${sl.title || ''}</h3>
+            <p class="text-xs sm:text-sm text-slate-200 break-words">${sl.subtitle || ''}</p>
+          </div>
+        </div>
+      `;
+      dots.innerHTML = slides.map((_, i) => `
+        <button onclick="goToSlide(${i})" class="h-2 rounded-full transition-all ${i === currentSlideIdx ? 'w-6 bg-brand-400' : 'w-2 bg-white/50'}"></button>
+      `).join('');
+
+      clearInterval(slideTimer);
+      if (slides.length > 1) {
+        slideTimer = setInterval(() => {
+          currentSlideIdx = (currentSlideIdx + 1) % slides.length;
+          renderSlider();
+        }, 4000);
+      }
+    }
+    function nextSlide() { const len = (appState.site.slides || []).length; if (len) { currentSlideIdx = (currentSlideIdx + 1) % len; renderSlider(); } }
+    function prevSlide() { const len = (appState.site.slides || []).length; if (len) { currentSlideIdx = (currentSlideIdx - 1 + len) % len; renderSlider(); } }
+    function goToSlide(i) { currentSlideIdx = i; renderSlider(); }
+
+    // ==================== YOUTUBE ====================
+    function renderYoutube() {
+      const sec = document.getElementById('sec-video');
+      const url = (appState.site.youtube_url || '').trim();
+      const vis = appState.site.section_visibility || {};
+      if (!url || vis.video === false) {
+        sec.classList.add('hidden');
+        return;
+      }
+      const match = url.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/);
+      if (match) {
+        document.getElementById('youtube-iframe').src = `https://www.youtube.com/embed/${match[1]}`;
+        sec.classList.remove('hidden');
+      } else {
+        sec.classList.add('hidden');
+      }
+    }
+
+    // ==================== KATALOG MOBIL BEKAS + LOAD MORE ====================
+    function renderCategoryFilters() {
+      const cats = ['ALL', ...new Set(appState.cars.map(c => c.kategori).filter(Boolean))];
+      document.getElementById('category-filters').innerHTML = cats.map(cat => `
+        <button onclick="setCategory('${cat}')" class="px-3.5 py-1.5 rounded-full text-xs font-bold transition ${activeCategory === cat ? 'bg-brand-600 text-white shadow' : 'bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700'}">
+          ${cat === 'ALL' ? 'Semua Unit (' + appState.cars.length + ')' : cat}
+        </button>
+      `).join('');
+    }
+
+    function setCategory(cat) {
+      activeCategory = cat;
+      visibleCatalogLimit = INITIAL_LOAD_COUNT;
+      renderCategoryFilters();
+      renderCatalog();
+    }
+
+    function resetAndRenderCatalog() {
+      visibleCatalogLimit = INITIAL_LOAD_COUNT;
+      renderCatalog();
+    }
+
+    function loadMoreCars() {
+      visibleCatalogLimit += INITIAL_LOAD_COUNT;
+      renderCatalog();
+    }
+
+    function getStatusColor(status) {
+      const st = String(status || 'READY').toUpperCase();
+      if (st === 'TERJUAL') return 'bg-rose-600';
+      if (st === 'BOOKED') return 'bg-amber-500';
+      return 'bg-emerald-600';
+    }
+
+    function renderCatalog() {
+      const q = (document.getElementById('catalog-search').value || '').toLowerCase();
+      const stFilter = document.getElementById('catalog-status-filter').value;
+
+      const filtered = appState.cars.filter(c => {
+        const matchCat = activeCategory === 'ALL' || c.kategori === activeCategory;
+        const matchSt = stFilter === 'ALL' || String(c.status || 'READY').toUpperCase() === stFilter;
+        const matchQ = !q || `${c.nama} ${c.tahun} ${c.kategori} ${c.warna} ${c.transmisi}`.toLowerCase().includes(q);
+        return matchCat && matchSt && matchQ;
+      });
+
+      const grid = document.getElementById('catalog-grid');
+      const lmWrap = document.getElementById('load-more-wrapper');
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full text-center py-12 text-slate-400 text-sm">Tidak ada unit yang cocok dengan pencarian Anda.</div>`;
+        lmWrap.classList.add('hidden');
+        return;
+      }
+
+      const shown = filtered.slice(0, visibleCatalogLimit);
+      grid.innerHTML = shown.map(c => {
+        const mainImg = (c.fotos && c.fotos[0]) ? c.fotos[0] : 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80';
+        const st = String(c.status || 'READY').toUpperCase();
+        const photoCount = (c.fotos || []).length;
+        return `
+          <div onclick="openCarModal('${c.id}')" class="group cursor-pointer rounded-2xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500 shadow-sm hover:shadow-xl transition flex flex-col">
+            <div class="relative aspect-[4/3] bg-slate-200 dark:bg-slate-800 overflow-hidden">
+              <img src="${mainImg}" alt="${c.nama}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 ${st === 'TERJUAL' ? 'grayscale opacity-75' : ''}" />
+              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-black text-white shadow ${getStatusColor(st)}">${st}</span>
+              ${c.badge ? `<span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-slate-900/80 text-amber-300">${c.badge}</span>` : ''}
+              ${photoCount > 1 ? `<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-black/70 text-white text-[10px] font-semibold"><i class="fa-regular fa-images mr-1"></i>${photoCount} Foto</span>` : ''}
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <div class="text-[11px] font-bold text-slate-400 uppercase">${c.kategori} • ${c.tahun || '-'}</div>
+                <h3 class="font-extrabold text-sm sm:text-base text-slate-900 dark:text-white mt-0.5 line-clamp-2">${c.nama}</h3>
+                <div class="mt-2 flex flex-wrap gap-1.5 text-[11px] text-slate-600 dark:text-slate-300">
+                  <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800"><i class="fa-solid fa-gauge-high text-brand-600 mr-1"></i>${c.km || '-'}</span>
+                  <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800"><i class="fa-solid fa-gear text-brand-600 mr-1"></i>${c.transmisi || '-'}</span>
+                </div>
+              </div>
+              <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+                <div class="font-black text-base sm:text-lg text-brand-600">${formatRp(c.harga)}</div>
+                <span class="text-xs font-bold text-slate-500 group-hover:text-brand-600">Detail <i class="fa-solid fa-arrow-right ml-0.5"></i></span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      if (filtered.length > visibleCatalogLimit) {
+        lmWrap.classList.remove('hidden');
+        document.getElementById('load-more-text').textContent = `Tampilkan Lebih Banyak (${filtered.length - visibleCatalogLimit} Unit Lagi)`;
+      } else {
+        lmWrap.classList.add('hidden');
+      }
+    }
+
+    // ==================== MODAL DETAIL MOBIL ====================
+    function openCarModal(id) {
+      const c = appState.cars.find(x => x.id === id);
+      if (!c) return;
+      const fotos = (c.fotos && c.fotos.length) ? c.fotos : ['https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80'];
+      const st = String(c.status || 'READY').toUpperCase();
+
+      document.getElementById('modal-car-title').textContent = c.nama;
+      document.getElementById('modal-main-photo').src = fotos[0];
+      const badge = document.getElementById('modal-status-badge');
+      badge.textContent = st;
+      badge.className = `absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-extrabold text-white shadow ${getStatusColor(st)}`;
+
+      document.getElementById('modal-thumbs').innerHTML = fotos.map((url, idx) => `
+        <img src="${url}" onclick="document.getElementById('modal-main-photo').src='${url}'" class="w-20 h-14 object-cover rounded-lg cursor-pointer border-2 ${idx === 0 ? 'border-brand-500' : 'border-transparent hover:border-brand-400'} shrink-0" />
+      `).join('');
+
+      document.getElementById('modal-car-price').textContent = formatRp(c.harga);
+      document.getElementById('modal-tahun').textContent = c.tahun || '-';
+      document.getElementById('modal-transmisi').textContent = c.transmisi || '-';
+      document.getElementById('modal-km').textContent = c.km || '-';
+      document.getElementById('modal-pajak').textContent = c.pajak || '-';
+      document.getElementById('modal-warna-kat').textContent = `${c.warna || '-'} • ${c.kategori}`;
+      document.getElementById('modal-specs').textContent = c.spesifikasi || '-';
+      document.getElementById('modal-desc').textContent = c.deskripsi || '-';
+
+      document.getElementById('modal-wa-btn').onclick = () => {
+        openWaDirect(`Halo ${appState.site.nama_sales}, saya tertarik dengan unit *${c.nama} (${c.tahun})* harga ${formatRp(c.harga)}. Apakah unit masih tersedia?`);
+      };
+      document.getElementById('modal-sim-btn').onclick = () => {
+        closeCarModal();
+        document.getElementById('sim-car-select').value = c.id;
+        onSimCarChange();
+        document.getElementById('sec-simulasi').scrollIntoView({ behavior: 'smooth' });
+      };
+
+      document.getElementById('car-detail-modal').classList.remove('hidden');
+    }
+
+    function closeCarModal() {
+      document.getElementById('car-detail-modal').classList.add('hidden');
+    }
+
+    // ==================== SIMULASI KREDIT (BUNGA FLAT 7.5% + ADMIN/FIDUSIA/PROVISI DI TDP) ====================
+    function renderSimAndFormSelects() {
+      const simSel = document.getElementById('sim-car-select');
+      const formSel = document.getElementById('f-mobil');
+      const opts = appState.cars.map(c => `<option value="${c.id}">${c.nama} (${c.tahun}) - ${formatRp(c.harga)}</option>`).join('');
+      simSel.innerHTML = opts || '<option value="">Input Harga Manual</option>';
+      formSel.innerHTML = `<option value="Konsultasi Pilihan Unit">Pilih Unit yang Diminati...</option>` + opts;
+      onSimCarChange();
+    }
+
+    function onSimCarChange() {
+      const id = document.getElementById('sim-car-select').value;
+      const c = appState.cars.find(x => x.id === id);
+      if (c) document.getElementById('sim-price').value = c.harga;
+      calculateCredit();
+    }
+
+    function calculateCredit() {
+      const price = Number(document.getElementById('sim-price').value) || 0;
+      const dpPct = Number(document.getElementById('sim-dp-pct').value) || 20;
+      const tenorYears = Number(document.getElementById('sim-tenor').value) || 4;
+      const insType = document.getElementById('sim-ins').value;
+
+      const dpMurni = price * (dpPct / 100);
+      const pokok = price - dpMurni;
+      const rateFlatPerYear = 0.075; // 7.5% flat/thn tersembunyi
+      const totalBunga = pokok * rateFlatPerYear * tenorYears;
+      const angsuran = Math.round((pokok + totalBunga) / (tenorYears * 12));
+
+      // Biaya tersembunyi masuk TDP: Admin Rp 2.000.000 + Fidusia Rp 500.000 + Provisi 1% + Asuransi
+      let insRate = 0.012 * tenorYears; // TLO
+      if (insType === 'kombinasi') insRate = 0.025 + (0.012 * Math.max(0, tenorYears - 1));
+      if (insType === 'allrisk') insRate = 0.025 * tenorYears;
+
+      const biayaAdmin = 2000000;
+      const biayaFidusia = 500000;
+      const biayaProvisi = Math.round(pokok * 0.01);
+      const biayaAsuransi = Math.round(price * insRate);
+      const tdp = Math.round(dpMurni + angsuran + biayaAdmin + biayaFidusia + biayaProvisi + biayaAsuransi);
+
+      document.getElementById('sim-result-tdp').textContent = formatRp(tdp);
+      document.getElementById('sim-result-installment').textContent = formatRp(angsuran) + ' /bln';
+    }
+
+    function sendSimToWa() {
+      const sel = document.getElementById('sim-car-select');
+      const carText = sel.options[sel.selectedIndex] ? sel.options[sel.selectedIndex].text : 'Mobil Pilihan';
+      const tdp = document.getElementById('sim-result-tdp').textContent;
+      const angs = document.getElementById('sim-result-installment').textContent;
+      const tenor = document.getElementById('sim-tenor').value;
+      const ins = document.getElementById('sim-ins').options[document.getElementById('sim-ins').selectedIndex].text;
+      openWaDirect(`Halo ${appState.site.nama_sales}, saya ingin konsultasi simulasi kredit:\n• Unit: ${carText}\n• Tenor: ${tenor} Tahun (${ins})\n• Estimasi TDP: ${tdp}\n• Estimasi Angsuran: ${angs}`);
+    }
+
+    // ==================== TESTIMONI, DELIVERY, FAQ, FORM ====================
+    function renderTestimonials() {
+      const cards = TESTIMONIALS.map(t => `
+        <div class="w-72 sm:w-80 shrink-0 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+          <div class="text-amber-400 text-xs mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">"${t.text}"</p>
+          <div class="mt-4 font-bold text-xs text-slate-900 dark:text-white">${t.name} <span class="font-normal text-slate-400">• ${t.city}</span></div>
+        </div>
+      `).join('');
+      document.getElementById('testimoni-track').innerHTML = cards + `<div class="marquee-clone flex gap-5">${cards}</div>`;
+    }
+
+    function renderDelivery() {
+      const items = appState.site.delivery || [];
+      if (!items.length) return;
+      const cards = items.map(d => `
+        <div onclick="openLightbox('${d.image}', '${(d.caption || '').replace(/'/g, "\\'")}')" class="w-64 sm:w-72 shrink-0 cursor-pointer rounded-2xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+          <img src="${d.image}" class="w-full h-44 object-cover" loading="lazy" />
+          <div class="p-3 text-xs font-semibold truncate">${d.caption || 'Serah Terima Unit'}</div>
+        </div>
+      `).join('');
+      document.getElementById('delivery-track').innerHTML = cards + `<div class="marquee-clone flex gap-5">${cards}</div>`;
+    }
+
+    function openLightbox(src, cap) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-caption').textContent = cap;
+      document.getElementById('lightbox-modal').classList.remove('hidden');
+    }
+
+    function renderFaq() {
+      document.getElementById('faq-list').innerHTML = FAQS.map((f, i) => `
+        <details class="faq-item group rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4">
+          <summary data-editable="faq_q_${i}" class="font-bold text-sm cursor-pointer list-none flex items-center justify-between gap-2">
+            <span>${f.q}</span>
+            <i class="fa-solid fa-chevron-down text-xs text-slate-400 group-open:rotate-180 transition"></i>
+          </summary>
+          <p data-editable="faq_a_${i}" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">${f.a}</p>
+        </details>
+      `).join('');
+    }
+
+    function submitBookingForm(e) {
+      e.preventDefault();
+      const nama = document.getElementById('f-nama').value;
+      const wa = document.getElementById('f-wa').value;
+      const sel = document.getElementById('f-mobil');
+      const mobil = sel.options[sel.selectedIndex] ? sel.options[sel.selectedIndex].text : '-';
+      const lokasi = document.getElementById('f-lokasi').value;
+      const domisili = document.getElementById('f-domisili').value;
+      const catatan = document.getElementById('f-catatan').value;
+      openWaDirect(`Halo ${appState.site.nama_sales}, saya ingin booking cek unit / test drive:\n• Nama: ${nama}\n• No. WA: ${wa}\n• Mobil: ${mobil}\n• Rencana: ${lokasi}\n• Domisili: ${domisili}\n• Catatan: ${catatan || '-'}`);
+    }
+
+    function injectTracking() {
+      const s = appState.site;
+      if (s.meta_pixel && !window._pixelLoaded) {
+        window._pixelLoaded = true;
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', s.meta_pixel); fbq('track', 'PageView');
+      }
+    }
+
+    // ==================== TRIGGER ADMIN & LOGIN 2 LEVEL PIN ====================
+    (function setupAdminTriggers() {
+      let lastTap = 0;
+      document.getElementById('dealer-logo-trigger').addEventListener('click', () => {
+        const now = Date.now();
+        if (now - lastTap <= 900) {
+          lastTap = 0;
+          if (authSession.loggedIn) openCmsModal();
+          else {
+            document.getElementById('pin-input').value = '';
+            document.getElementById('pin-error').classList.add('hidden');
+            document.getElementById('pin-modal').classList.remove('hidden');
+            setTimeout(() => document.getElementById('pin-input').focus(), 100);
+          }
+        } else {
+          lastTap = now;
+        }
+      });
+
+      window.addEventListener('keydown', e => {
+        if ((e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'e') || (e.altKey && e.key.toLowerCase() === 'e')) {
+          e.preventDefault();
+          if (authSession.loggedIn) openCmsModal();
+          else document.getElementById('pin-modal').classList.remove('hidden');
+        }
+      });
+    })();
+
+    async function submitPinLogin() {
+      const pin = document.getElementById('pin-input').value.trim();
+      const errEl = document.getElementById('pin-error');
+      const btn = document.getElementById('btn-submit-pin');
+      if (!pin) return;
+
+      btn.disabled = true;
+      btn.textContent = 'Memeriksa PIN...';
+      errEl.classList.add('hidden');
+
+      try {
+        if (isApiConfigured()) {
+          const res = await fetch(GAS_API_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({ action: 'verify_pin', pin, domain: CURRENT_DOMAIN })
+          });
+          const data = await res.json();
+          if (!data.ok) throw new Error(data.error || 'PIN salah');
+          authSession = { loggedIn: true, role: data.role, pin };
+        } else {
+          // Mode Preview Lokal (sebelum GAS_API_URL diisi)
+          if (pin === '1234') authSession = { loggedIn: true, role: 'admin', pin };
+          else if (pin === '5678') authSession = { loggedIn: true, role: 'sales', pin };
+          else throw new Error('Mode Preview: Gunakan PIN 1234 (Admin) atau 5678 (Sales).');
+        }
+
+        document.getElementById('pin-modal').classList.add('hidden');
+        document.getElementById('btn-open-cms').classList.remove('hidden');
+        document.getElementById('btn-exit-admin-header').classList.remove('hidden');
+        openCmsModal();
+        showToast(`Berhasil masuk sebagai ${authSession.role === 'admin' ? 'Admin Utama' : 'Sales Domain'}`);
+      } catch (err) {
+        errEl.textContent = err.message;
+        errEl.classList.remove('hidden');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Masuk Editor';
+      }
+    }
+
+    function logoutAdmin() {
+      authSession = { loggedIn: false, role: null, pin: '' };
+      toggleInlineEdit(false);
+      closeCmsModal();
+      document.getElementById('btn-open-cms').classList.add('hidden');
+      document.getElementById('btn-exit-admin-header').classList.add('hidden');
+      showToast('Berhasil keluar dari Mode Admin.');
+    }
+
+    // ==================== CMS MODAL & TABS ====================
+    function openCmsModal() {
+      const isAdmin = authSession.role === 'admin';
+      document.getElementById('cms-role-badge').textContent = isAdmin ? 'ADMIN UTAMA' : 'SALES DOMAIN';
+      document.getElementById('cms-domain-label').textContent = CURRENT_DOMAIN;
+      document.getElementById('pin-role-text').textContent = isAdmin ? 'Admin Utama' : 'Sales Domain Ini';
+
+      // Sembunyikan Tab Stok Pusat & Tab Multi-Domain jika login sebagai Sales
+      document.getElementById('tab-btn-cars').classList.toggle('hidden', !isAdmin);
+      document.getElementById('tab-btn-sales').classList.toggle('hidden', !isAdmin);
+
+      populateCmsForms();
+      switchCmsTab(1);
+      document.getElementById('cms-modal').classList.remove('hidden');
+    }
+
+    function closeCmsModal() {
+      document.getElementById('cms-modal').classList.add('hidden');
+    }
+
+    function switchCmsTab(num) {
+      document.querySelectorAll('.cms-tab-pane').forEach(p => p.classList.add('hidden'));
+      document.getElementById('cms-tab-' + num).classList.remove('hidden');
+      document.querySelectorAll('.cms-tab-btn').forEach(b => {
+        const active = b.getAttribute('data-tab-btn') == num;
+        b.className = `cms-tab-btn px-3 py-1.5 rounded-lg transition ${active ? 'bg-brand-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200'}`;
+        if (b.id === 'tab-btn-cars' && authSession.role !== 'admin') b.classList.add('hidden');
+        if (b.id === 'tab-btn-sales' && authSession.role !== 'admin') b.classList.add('hidden');
+      });
+      if (num === 7 && authSession.role === 'admin') loadSalesDomainsList();
+    }
+
+    function populateCmsForms() {
+      const s = appState.site;
+      document.getElementById('ed-dealer').value = s.nama_dealer || '';
+      document.getElementById('ed-sales').value = s.nama_sales || '';
+      document.getElementById('ed-wa').value = s.no_wa || '';
+      document.getElementById('ed-hours').value = s.jam_operasional || '';
+      document.getElementById('ed-address').value = s.alamat || '';
+      document.getElementById('ed-running').value = s.running_text || '';
+      document.getElementById('ed-promo-t').value = s.promo_judul || '';
+      document.getElementById('ed-promo-d').value = s.promo_deskripsi || '';
+      document.getElementById('ed-pixel').value = s.meta_pixel || '';
+      document.getElementById('ed-gtm').value = s.gtm_id || '';
+      document.getElementById('ed-ga4').value = s.ga4_id || '';
+      document.getElementById('ed-logo-url').value = s.logo_image || '';
+      document.getElementById('ed-hero-url').value = s.hero_image || '';
+      document.getElementById('ed-youtube').value = s.youtube_url || '';
+
+      renderCmsSectionsList();
+      renderCmsCarsList();
+      renderCmsSlidesList();
+      renderCmsDeliveryList();
+    }
+
+    // ==================== KOMPRESI & UPLOAD FOTO KE GOOGLE DRIVE ====================
+    function compressImageFile(file, maxWidth = 960, quality = 0.78) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = e => {
+          const img = new Image();
+          img.onload = () => {
+            let w = img.width, h = img.height;
+            if (w > maxWidth) { h = Math.round((h * maxWidth) / w); w = maxWidth; }
+            const canvas = document.createElement('canvas');
+            canvas.width = w; canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, w, h);
+            resolve(canvas.toDataURL('image/jpeg', quality));
+          };
+          img.onerror = reject;
+          img.src = e.target.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function uploadFileToDrive(file) {
+      const base64 = await compressImageFile(file, 960, 0.78);
+      if (!isApiConfigured()) {
+        showToast('Mode Preview: Foto disimpan lokal sementara (pasang GAS_API_URL agar masuk Google Drive).');
+        return base64;
+      }
+      const res = await apiPost({
+        action: 'upload_image',
+        base64,
+        mimeType: 'image/jpeg',
+        filename: 'kaysan_' + Date.now() + '.jpg'
+      });
+      if (!res.ok) throw new Error(res.error || 'Gagal upload ke Drive');
+      return res.url;
+    }
+
+    async function uploadSingleImageToDrive(input, targetInputId) {
+      if (!input.files || !input.files[0]) return;
+      showToast('Mengompres & mengupload ke Google Drive...');
+      try {
+        const url = await uploadFileToDrive(input.files[0]);
+        document.getElementById(targetInputId).value = url;
+        showToast('Foto berhasil diupload ke Google Drive!');
+      } catch (err) {
+        showToast(err.message, true);
+      }
+      input.value = '';
+    }
+
+    // ==================== TAB 1: SAVE PROFIL & LAYOUT ====================
+    function renderCmsSectionsList() {
+      const order = appState.site.section_order || Object.keys(SECTION_LABELS);
+      const vis = appState.site.section_visibility || {};
+      document.getElementById('cms-sections-list').innerHTML = order.map((id, idx) => `
+        <div class="flex items-center justify-between p-2.5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs">
+          <span class="font-bold">${idx + 1}. ${SECTION_LABELS[id] || id}</span>
+          <div class="flex items-center gap-2">
+            <button onclick="moveSection(${idx}, -1)" class="px-2 py-1 rounded bg-slate-200 dark:bg-slate-800">▲</button>
+            <button onclick="moveSection(${idx}, 1)" class="px-2 py-1 rounded bg-slate-200 dark:bg-slate-800">▼</button>
+            <label class="flex items-center gap-1 cursor-pointer">
+              <input type="checkbox" ${vis[id] !== false ? 'checked' : ''} onchange="toggleSectionVis('${id}', this.checked)" /> Tampil
+            </label>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function moveSection(idx, dir) {
+      const arr = [...appState.site.section_order];
+      const target = idx + dir;
+      if (target < 0 || target >= arr.length) return;
+      [arr[idx], arr[target]] = [arr[target], arr[idx]];
+      appState.site.section_order = arr;
+      renderCmsSectionsList();
+      applySectionLayout();
+    }
+
+    function toggleSectionVis(id, checked) {
+      appState.site.section_visibility[id] = checked;
+      applySectionLayout();
+    }
+
+    async function saveSiteProfileToServer() {
+      const s = appState.site;
+      s.nama_dealer = document.getElementById('ed-dealer').value.trim() || 'Kaysan RD Mobilindo';
+      s.nama_sales = document.getElementById('ed-sales').value.trim() || 'Admin';
+      s.no_wa = normalizeWa(document.getElementById('ed-wa').value);
+      s.jam_operasional = document.getElementById('ed-hours').value.trim();
+      s.alamat = document.getElementById('ed-address').value.trim();
+      s.running_text = document.getElementById('ed-running').value.trim();
+      s.promo_judul = document.getElementById('ed-promo-t').value.trim();
+      s.promo_deskripsi = document.getElementById('ed-promo-d').value.trim();
+      s.meta_pixel = document.getElementById('ed-pixel').value.trim();
+      s.gtm_id = document.getElementById('ed-gtm').value.trim();
+      s.ga4_id = document.getElementById('ed-ga4').value.trim();
+      s.logo_image = document.getElementById('ed-logo-url').value.trim();
+      s.hero_image = document.getElementById('ed-hero-url').value.trim();
+      s.youtube_url = document.getElementById('ed-youtube').value.trim();
+
+      renderAll();
+      localStorage.setItem(CACHE_KEY, JSON.stringify(appState));
+
+      if (!isApiConfigured()) {
+        showToast('Disimpan lokal (pasang GAS_API_URL untuk simpan permanen ke Google Sheets).');
+        return;
+      }
+
+      showToast('Menyimpan profil domain ke Google Sheets...');
+      try {
+        const res = await apiPost({ action: 'save_site', site: appState.site });
+        if (!res.ok) throw new Error(res.error);
+        showToast(res.message || 'Tersimpan ke server!');
+      } catch (err) {
+        showToast(err.message, true);
+      }
+    }
+
+    // ==================== TAB 2: CRUD STOK MOBIL PUSAT ====================
+    function renderCmsCarsList() {
+      document.getElementById('cms-cars-list').innerHTML = appState.cars.map((c, idx) => {
+        const img = (c.fotos && c.fotos[0]) ? c.fotos[0] : '';
+        return `
+          <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+            <div class="flex items-center gap-3 min-w-0">
+              <img src="${img}" class="w-14 h-10 rounded-lg object-cover bg-slate-200 shrink-0" />
+              <div class="min-w-0">
+                <div class="font-bold text-xs sm:text-sm truncate">${c.nama} <span class="text-[10px] px-1.5 py-0.5 rounded text-white ${getStatusColor(c.status)}">${c.status}</span></div>
+                <div class="text-[11px] text-slate-500 truncate">${c.tahun} • ${formatRp(c.harga)} • ${(c.fotos || []).length} Foto</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0 text-xs">
+              <button onclick="moveCar(${idx}, -1)" class="px-2 py-1 rounded bg-slate-200 dark:bg-slate-800">▲</button>
+              <button onclick="moveCar(${idx}, 1)" class="px-2 py-1 rounded bg-slate-200 dark:bg-slate-800">▼</button>
+              <button onclick="openCarEditorForm(${idx})" class="px-2.5 py-1 rounded bg-blue-600 text-white font-bold">Edit</button>
+              <button onclick="deleteCar(${idx})" class="px-2.5 py-1 rounded bg-rose-600 text-white font-bold">Hapus</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openCarEditorForm(idx) {
+      const box = document.getElementById('car-editor-box');
+      document.getElementById('ce-idx').value = idx;
+      if (idx === -1) {
+        document.getElementById('car-editor-heading').textContent = 'Tambah Unit Mobil Baru';
+        ['ce-nama','ce-harga','ce-tahun','ce-km','ce-pajak','ce-warna','ce-badge','ce-spesifikasi','ce-deskripsi'].forEach(id => document.getElementById(id).value = '');
+        document.getElementById('ce-kategori').value = 'MPV';
+        document.getElementById('ce-transmisi').value = 'Automatic (CVT)';
+        document.getElementById('ce-status').value = 'READY';
+        tempCarPhotos = [];
+      } else {
+        const c = appState.cars[idx];
+        document.getElementById('car-editor-heading').textContent = 'Edit Unit: ' + c.nama;
+        document.getElementById('ce-nama').value = c.nama || '';
+        document.getElementById('ce-harga').value = c.harga || 0;
+        document.getElementById('ce-kategori').value = c.kategori || 'MPV';
+        document.getElementById('ce-tahun').value = c.tahun || '';
+        document.getElementById('ce-transmisi').value = c.transmisi || 'Automatic';
+        document.getElementById('ce-km').value = c.km || '';
+        document.getElementById('ce-pajak').value = c.pajak || '';
+        document.getElementById('ce-warna').value = c.warna || '';
+        document.getElementById('ce-status').value = c.status || 'READY';
+        document.getElementById('ce-badge').value = c.badge || '';
+        document.getElementById('ce-spesifikasi').value = c.spesifikasi || '';
+        document.getElementById('ce-deskripsi').value = c.deskripsi || '';
+        tempCarPhotos = Array.isArray(c.fotos) ? [...c.fotos] : [];
+      }
+      renderTempCarPhotos();
+      box.classList.remove('hidden');
+      box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function closeCarEditorForm() {
+      document.getElementById('car-editor-box').classList.add('hidden');
+    }
+
+    function renderTempCarPhotos() {
+      document.getElementById('ce-photos-preview').innerHTML = tempCarPhotos.map((url, i) => `
+        <div class="relative w-20 h-16 rounded-lg overflow-hidden border border-slate-300 dark:border-slate-700">
+          <img src="${url}" class="w-full h-full object-cover" />
+          <button type="button" onclick="tempCarPhotos.splice(${i},1); renderTempCarPhotos();" class="absolute top-0.5 right-0.5 w-5 h-5 rounded-full bg-rose-600 text-white text-[10px] flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+      `).join('') || '<span class="text-xs text-slate-400">Belum ada foto. Upload dari HP atau tempel URL.</span>';
+    }
+
+    async function uploadCarPhotosToDrive(input) {
+      if (!input.files || !input.files.length) return;
+      showToast(`Mengupload ${input.files.length} foto ke Google Drive...`);
+      try {
+        for (const f of input.files) {
+          const url = await uploadFileToDrive(f);
+          tempCarPhotos.push(url);
+          renderTempCarPhotos();
+        }
+        showToast('Semua foto berhasil diupload ke Google Drive!');
+      } catch (err) {
+        showToast(err.message, true);
+      }
+      input.value = '';
+    }
+
+    function addCarPhotoByUrl() {
+      const inp = document.getElementById('ce-photo-url-add');
+      if (inp.value.trim()) {
+        tempCarPhotos.push(inp.value.trim());
+        inp.value = '';
+        renderTempCarPhotos();
+      }
+    }
+
+    function commitCarEditorForm() {
+      const idx = Number(document.getElementById('ce-idx').value);
+      const nama = document.getElementById('ce-nama').value.trim();
+      if (!nama) return showToast('Nama mobil wajib diisi!', true);
+
+      const obj = {
+        id: idx === -1 ? ('car-' + Date.now()) : appState.cars[idx].id,
+        nama,
+        harga: Number(document.getElementById('ce-harga').value) || 0,
+        kategori: document.getElementById('ce-kategori').value,
+        tahun: document.getElementById('ce-tahun').value.trim(),
+        transmisi: document.getElementById('ce-transmisi').value,
+        km: document.getElementById('ce-km').value.trim(),
+        pajak: document.getElementById('ce-pajak').value.trim(),
+        warna: document.getElementById('ce-warna').value.trim(),
+        status: document.getElementById('ce-status').value,
+        badge: document.getElementById('ce-badge').value.trim(),
+        spesifikasi: document.getElementById('ce-spesifikasi').value.trim(),
+        deskripsi: document.getElementById('ce-deskripsi').value.trim(),
+        fotos: [...tempCarPhotos]
+      };
+
+      if (idx === -1) appState.cars.unshift(obj);
+      else appState.cars[idx] = obj;
+
+      closeCarEditorForm();
+      renderCmsCarsList();
+      renderAll();
+      showToast('Unit masuk daftar. Klik "Simpan Stok ke Semua Domain" agar tersimpan permanen!');
+    }
+
+    function moveCar(idx, dir) {
+      const t = idx + dir;
+      if (t < 0 || t >= appState.cars.length) return;
+      [appState.cars[idx], appState.cars[t]] = [appState.cars[t], appState.cars[idx]];
+      renderCmsCarsList();
+      renderAll();
+    }
+
+    function deleteCar(idx) {
+      if (!confirm('Hapus unit ini dari stok pusat?')) return;
+      appState.cars.splice(idx, 1);
+      renderCmsCarsList();
+      renderAll();
+    }
+
+    async function saveCarsToServer() {
+      localStorage.setItem(CACHE_KEY, JSON.stringify(appState));
+      if (!isApiConfigured()) return showToast('Disimpan lokal (pasang GAS_API_URL untuk sinkron ke Google Sheets).');
+      showToast('Menyinkronkan stok pusat ke semua domain...');
+      try {
+        const res = await apiPost({ action: 'save_cars', cars: appState.cars });
+        if (!res.ok) throw new Error(res.error);
+        showToast(res.message || 'Stok pusat tersinkronisasi!');
+      } catch (err) {
+        showToast(err.message, true);
+      }
+    }
+
+    // ==================== TAB 3: INLINE TEXT EDIT & PIN ====================
+    function toggleInlineEdit(enable) {
+      document.body.classList.toggle('inline-edit-active', enable);
+      document.getElementById('inline-edit-bar').classList.toggle('hidden', !enable);
+      document.querySelectorAll('[data-editable]').forEach(el => {
+        el.contentEditable = enable ? 'true' : 'false';
+      });
+      document.querySelectorAll('.faq-item').forEach(d => {
+        if (enable) d.setAttribute('open', 'true');
+        else d.removeAttribute('open');
+      });
+    }
+
+    async function saveInlineTextsToServer() {
+      const map = {};
+      document.querySelectorAll('[data-editable]').forEach(el => {
+        const key = el.getAttribute('data-editable');
+        map[key] = el.textContent.trim();
+      });
+      appState.site.inline_texts = map;
+      appState.site.hero_badge = map.hero_badge || appState.site.hero_badge;
+      appState.site.hero_judul = map.hero_judul || appState.site.hero_judul;
+      appState.site.hero_subjudul = map.hero_subjudul || appState.site.hero_subjudul;
+      appState.site.promo_judul = map.promo_judul || appState.site.promo_judul;
+      appState.site.promo_deskripsi = map.promo_deskripsi || appState.site.promo_deskripsi;
+      toggleInlineEdit(false);
+      await saveSiteProfileToServer();
+    }
+
+    async function changePinOnServer() {
+      const newPin = document.getElementById('ed-new-pin').value.trim();
+      if (newPin.length < 4) return showToast('PIN minimal 4 karakter!', true);
+      if (!isApiConfigured()) return showToast('Pasang GAS_API_URL terlebih dahulu.', true);
+      try {
+        const res = await apiPost({ action: 'change_pin', newPin });
+        if (!res.ok) throw new Error(res.error);
+        authSession.pin = newPin;
+        document.getElementById('ed-new-pin').value = '';
+        showToast(res.message);
+      } catch (err) {
+        showToast(err.message, true);
+      }
+    }
+
+    // ==================== TAB 4 & 6: SLIDES & DELIVERY ====================
+    function renderCmsSlidesList() {
+      const slides = appState.site.slides || [];
+      document.getElementById('cms-slides-list').innerHTML = slides.map((sl, i) => `
+        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2 text-xs">
+          <div class="flex justify-between font-bold"><span>Slide #${i + 1}</span><button onclick="appState.site.slides.splice(${i},1); renderCmsSlidesList(); renderSlider();" class="text-rose-500">Hapus</button></div>
+          <div class="grid sm:grid-cols-2 gap-2">
+            <input value="${sl.badge || ''}" oninput="appState.site.slides[${i}].badge=this.value; renderSlider();" placeholder="Badge" class="px-2.5 py-1.5 rounded border dark:border-slate-700 dark:bg-slate-900" />
+            <input value="${sl.title || ''}" oninput="appState.site.slides[${i}].title=this.value; renderSlider();" placeholder="Judul Slide" class="px-2.5 py-1.5 rounded border dark:border-slate-700 dark:bg-slate-900" />
+            <input value="${sl.subtitle || ''}" oninput="appState.site.slides[${i}].subtitle=this.value; renderSlider();" placeholder="Subjudul" class="sm:col-span-2 px-2.5 py-1.5 rounded border dark:border-slate-700 dark:bg-slate-900" />
+            <input id="sl-img-${i}" value="${sl.image || ''}" oninput="appState.site.slides[${i}].image=this.value; renderSlider();" placeholder="URL Gambar" class="px-2.5 py-1.5 rounded border dark:border-slate-700 dark:bg-slate-900" />
+            <input type="file" accept="image/*" onchange="uploadSlideImage(this, ${i})" />
+          </div>
+        </div>
+      `).join('');
+    }
+    function addSlideItem() {
+      appState.site.slides.push({ badge: 'PROMO', title: 'Judul Promo Baru', subtitle: 'Keterangan promo...', image: '' });
+      renderCmsSlidesList();
+    }
+    async function uploadSlideImage(input, i) {
+      if (!input.files[0]) return;
+      showToast('Mengupload slide ke Google Drive...');
+      try {
+        const url = await uploadFileToDrive(input.files[0]);
+        appState.site.slides[i].image = url;
+        renderCmsSlidesList(); renderSlider();
+        showToast('Slide berhasil diupload!');
+      } catch (e) { showToast(e.message, true); }
+    }
+
+    function renderCmsDeliveryList() {
+      const items = appState.site.delivery || [];
+      document.getElementById('cms-delivery-list').innerHTML = items.map((d, i) => `
+        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 grid sm:grid-cols-3 gap-2 items-center text-xs">
+          <input value="${d.caption || ''}" oninput="appState.site.delivery[${i}].caption=this.value; renderDelivery();" placeholder="Keterangan Serah Terima" class="px-2.5 py-1.5 rounded border dark:border-slate-700 dark:bg-slate-900" />
+          <input value="${d.image || ''}" oninput="appState.site.delivery[${i}].image=this.value; renderDelivery();" placeholder="URL Foto" class="px-2.5 py-1.5 rounded border dark:border-slate-700 dark:bg-slate-900" />
+          <div class="flex items-center gap-2">
+            <input type="file" accept="image/*" onchange="uploadDeliveryImage(this, ${i})" class="w-full" />
+            <button onclick="appState.site.delivery.splice(${i},1); renderCmsDeliveryList(); renderDelivery();" class="text-rose-500 font-bold shrink-0">Hapus</button>
+          </div>
+        </div>
+      `).join('');
+    }
+    function addDeliveryItem() {
+      appState.site.delivery.push({ caption: 'Serah Terima Unit', image: '' });
+      renderCmsDeliveryList();
+    }
+    async function uploadDeliveryImage(input, i) {
+      if (!input.files[0]) return;
+      showToast('Mengupload foto delivery ke Drive...');
+      try {
+        const url = await uploadFileToDrive(input.files[0]);
+        appState.site.delivery[i].image = url;
+        renderCmsDeliveryList(); renderDelivery();
+        showToast('Foto delivery berhasil diupload!');
+      } catch (e) { showToast(e.message, true); }
+    }
+
+    // ==================== TAB 7: MULTI-DOMAIN SALES (KHUSUS ADMIN UTAMA) ====================
+    async function loadSalesDomainsList() {
+      const listEl = document.getElementById('cms-sales-domains-list');
+      if (!isApiConfigured()) {
+        listEl.innerHTML = `<div class="text-xs text-amber-600">Pasang URL Google Apps Script di <code>GAS_API_URL</code> untuk mengelola multi-domain sales.</div>`;
+        return;
+      }
+      listEl.innerHTML = `<div class="text-xs text-slate-400">Memuat daftar domain sales...</div>`;
+      try {
+        const res = await apiPost({ action: 'list_sales' });
+        if (!res.ok) throw new Error(res.error);
+        listEl.innerHTML = res.sales.map(s => `
+          <div class="flex flex-wrap items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs">
+            <div>
+              <div class="font-black text-brand-600">${s.domain}</div>
+              <div class="text-slate-600 dark:text-slate-300">${s.nama_sales} • WA: ${s.no_wa} • PIN Sales: <span class="font-mono font-bold">${s.pin_sales}</span></div>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="fillSalesForm('${s.domain}','${s.nama_dealer}','${s.nama_sales}','${s.no_wa}','${s.pin_sales}')" class="px-2.5 py-1 rounded bg-blue-600 text-white font-bold">Edit</button>
+              ${s.domain !== 'default' ? `<button onclick="deleteSalesDomain('${s.domain}')" class="px-2.5 py-1 rounded bg-rose-600 text-white font-bold">Hapus</button>` : ''}
+            </div>
+          </div>
+        `).join('');
+      } catch (err) {
+        listEl.innerHTML = `<div class="text-xs text-rose-500">${err.message}</div>`;
+      }
+    }
+
+    function fillSalesForm(d, dealer, sales, wa, pin) {
+      document.getElementById('ms-domain').value = d;
+      document.getElementById('ms-dealer').value = dealer;
+      document.getElementById('ms-sales').value = sales;
+      document.getElementById('ms-wa').value = wa;
+      document.getElementById('ms-pin').value = pin;
+    }
+
+    async function saveMultiSalesDomain() {
+      const targetDomain = document.getElementById('ms-domain').value.trim();
+      if (!targetDomain) return showToast('Isi nama domain terlebih dahulu!', true);
+      try {
+        const res = await apiPost({
+          action: 'upsert_sales',
+          targetDomain,
+          nama_dealer: document.getElementById('ms-dealer').value.trim(),
+          nama_sales: document.getElementById('ms-sales').value.trim(),
+          no_wa: document.getElementById('ms-wa').value.trim(),
+          pin_sales: document.getElementById('ms-pin').value.trim()
+        });
+        if (!res.ok) throw new Error(res.error);
+        showToast(res.message);
+        loadSalesDomainsList();
+      } catch (err) {
+        showToast(err.message, true);
+      }
+    }
+
+    async function deleteSalesDomain(targetDomain) {
+      if (!confirm(`Hapus domain ${targetDomain}?`)) return;
+      try {
+        const res = await apiPost({ action: 'delete_sales', targetDomain });
+        if (!res.ok) throw new Error(res.error);
+        showToast(res.message);
+        loadSalesDomainsList();
+      } catch (err) {
+        showToast(err.message, true);
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
