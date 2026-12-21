@@ -947,23 +947,23 @@
       <div class="max-w-7xl mx-auto px-4">
         <div class="relative rounded-2xl overflow-hidden shadow-lg bg-slate-900">
           <div id="promo-slider-container" class="relative w-full aspect-[16/9] sm:aspect-[21/9]">
-        <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Mobil Bekas Berkualitas Lulus Inspeksi 160 Titik" class="w-full h-full object-cover">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Tukar Tambah Mobil Lama Anda dengan Harga Tinggi" class="w-full h-full object-cover">
         <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent flex items-end p-5 sm:p-10">
           <div class="max-w-2xl text-white space-y-1.5">
-            <span class="inline-block px-2.5 py-0.5 rounded-full bg-brand-500 text-slate-950 text-[10px] sm:text-xs font-black uppercase">GARANSI 1 TAHUN</span>
-            <h3 class="text-lg sm:text-3xl font-black leading-snug break-words">Mobil Bekas Berkualitas Lulus Inspeksi 160 Titik</h3>
-            <p class="text-xs sm:text-sm text-slate-200 break-words">Bebas tabrak, bebas banjir, kilometer asli, dan dokumen resmi terjamin.</p>
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-brand-500 text-slate-950 text-[10px] sm:text-xs font-black uppercase">TUKAR TAMBAH MUDAH</span>
+            <h3 class="text-lg sm:text-3xl font-black leading-snug break-words">Tukar Tambah Mobil Lama Anda dengan Harga Tinggi</h3>
+            <p class="text-xs sm:text-sm text-slate-200 break-words">Tim appraisal kami siap jemput cek unit langsung ke rumah atau kantor Anda.</p>
           </div>
         </div>
       </div>
           <button onclick="prevSlide()" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/50 hover:bg-black/75 text-white flex items-center justify-center"><i class="fa-solid fa-chevron-left"></i></button>
           <button onclick="nextSlide()" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/50 hover:bg-black/75 text-white flex items-center justify-center"><i class="fa-solid fa-chevron-right"></i></button>
           <div id="promo-slider-dots" class="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-1.5">
-        <button onclick="goToSlide(0)" class="h-2 rounded-full transition-all w-6 bg-brand-400"></button>
+        <button onclick="goToSlide(0)" class="h-2 rounded-full transition-all w-2 bg-white/50"></button>
       
         <button onclick="goToSlide(1)" class="h-2 rounded-full transition-all w-2 bg-white/50"></button>
       
-        <button onclick="goToSlide(2)" class="h-2 rounded-full transition-all w-2 bg-white/50"></button>
+        <button onclick="goToSlide(2)" class="h-2 rounded-full transition-all w-6 bg-brand-400"></button>
       </div>
         </div>
       </div>
@@ -1654,7 +1654,7 @@
         <button onclick="switchCmsTab(4)" data-tab-btn="4" class="cms-tab-btn px-3 py-1.5 rounded-lg transition bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200">4. Slide Banner</button>
         <button onclick="switchCmsTab(5)" data-tab-btn="5" class="cms-tab-btn px-3 py-1.5 rounded-lg transition bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200">5. Video YouTube</button>
         <button onclick="switchCmsTab(6)" data-tab-btn="6" class="cms-tab-btn px-3 py-1.5 rounded-lg transition bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200">6. Foto Delivery</button>
-        <button onclick="switchCmsTab(7)" data-tab-btn="7" id="tab-btn-sales" class="cms-tab-btn px-3 py-1.5 rounded-lg transition bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200">7. Multi-Domain Sales</button>
+        <button onclick="switchCmsTab(7)" data-tab-btn="7" id="tab-btn-sales" class="cms-tab-btn px-3 py-1.5 rounded-lg transition bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hidden"><i class="fa-solid fa-globe mr-1"></i>7. Multi-Domain Sales</button>
         <button onclick="switchCmsTab(8)" data-tab-btn="8" id="tab-btn-export" class="cms-tab-btn px-3 py-1.5 rounded-lg transition bg-brand-600 text-white hidden"><i class="fa-solid fa-file-export mr-1"></i>8. Export &amp; Import</button>
       </div>
 
@@ -2203,7 +2203,7 @@
         </div>
 
         <!-- TAB 7: KELOLA MULTI-DOMAIN SALES (KHUSUS ADMIN UTAMA) -->
-        <div id="cms-tab-7" class="cms-tab-pane hidden space-y-5">
+        <div id="cms-tab-7" class="cms-tab-pane space-y-5 hidden">
           <div class="p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 text-xs">
             <strong>Multi-Domain Sales:</strong> Tambahkan domain Vercel baru di sini setiap kali ada penambahan sales. Stok mobil otomatis sinkron, sedangkan Nama Sales, Nomor WA, dan Teks tetap terpisah per domain.
           </div>
@@ -2219,7 +2219,40 @@
             </div>
           </div>
 
-          <div id="cms-sales-domains-list" class="space-y-2"></div>
+          <div id="cms-sales-domains-list" class="space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs">
+            <div>
+              <div class="font-black text-brand-600">default</div>
+              <div class="text-slate-600 dark:text-slate-300">Novi • WA: 6281511408558 • PIN Sales: <span class="font-mono font-bold">1234</span></div>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="fillSalesFormByIndex(0)" class="px-2.5 py-1 rounded bg-blue-600 text-white font-bold">Edit</button>
+              
+            </div>
+          </div>
+        
+          <div class="flex flex-wrap items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs">
+            <div>
+              <div class="font-black text-brand-600">aris-kaysanrdmobilindo.vercel.app</div>
+              <div class="text-slate-600 dark:text-slate-300">Aris • WA: 6287885393292 • PIN Sales: <span class="font-mono font-bold">5678</span></div>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="fillSalesFormByIndex(1)" class="px-2.5 py-1 rounded bg-blue-600 text-white font-bold">Edit</button>
+              <button onclick="deleteSalesDomainByIndex(1)" class="px-2.5 py-1 rounded bg-rose-600 text-white font-bold">Hapus</button>
+            </div>
+          </div>
+        
+          <div class="flex flex-wrap items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs">
+            <div>
+              <div class="font-black text-brand-600">kaysan-rd-mobilindo.vercel.app</div>
+              <div class="text-slate-600 dark:text-slate-300">Novi • WA: 6281511408558 • PIN Sales: <span class="font-mono font-bold">1234</span></div>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="fillSalesFormByIndex(2)" class="px-2.5 py-1 rounded bg-blue-600 text-white font-bold">Edit</button>
+              <button onclick="deleteSalesDomainByIndex(2)" class="px-2.5 py-1 rounded bg-rose-600 text-white font-bold">Hapus</button>
+            </div>
+          </div>
+        </div>
         </div>
 
         <!-- TAB 8: EXPORT & IMPORT BACKUP (TERSEMBUNYI - UNLOCK VIA 2x KLIK SIMPAN PROFIL + PASSWORD) -->
@@ -2285,16 +2318,16 @@
     </div>
   </div>
 
-  <!-- MODAL PASSWORD EXPORT & IMPORT -->
+  <!-- MODAL PASSWORD TAB 7 & 8 (MULTI-DOMAIN & EXPORT/IMPORT) -->
   <div id="export-auth-modal" class="fixed inset-0 z-[75] bg-black/75 backdrop-blur-sm flex items-center justify-center p-4 hidden">
     <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-slate-200 dark:border-slate-800 space-y-4">
       <div class="flex items-center justify-between">
-        <h3 class="font-black text-base flex items-center gap-2"><i class="fa-solid fa-lock text-indigo-500"></i> Akses Export &amp; Import</h3>
+        <h3 class="font-black text-base flex items-center gap-2"><i class="fa-solid fa-lock text-indigo-500"></i> Akses Tab 7 &amp; 8</h3>
         <button onclick="closeExportAuthModal()" class="text-slate-400 hover:text-slate-600"><i class="fa-solid fa-xmark"></i></button>
       </div>
-      <p class="text-xs text-slate-500">Masukkan password khusus untuk membuka tab <strong>Export &amp; Import</strong>.</p>
-      <input id="export-pwd-input" type="password" onkeydown="if(event.key==='Enter') submitExportAuth()" placeholder="Masukkan password..." class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-center text-sm font-bold tracking-wider">
-      <div id="export-pwd-error" class="hidden text-xs text-rose-500 font-semibold text-center"></div>
+      <p class="text-xs text-slate-500">Masukkan sandi khusus untuk membuka <strong>Tab 7 (Multi-Domain Sales)</strong> &amp; <strong>Tab 8 (Export &amp; Import)</strong>.</p>
+      <input id="export-pwd-input" type="password" onkeydown="if(event.key==='Enter') submitExportAuth()" placeholder="Masukkan sandi..." class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-center text-sm font-bold tracking-wider">
+      <div id="export-pwd-error" class="text-xs text-rose-500 font-semibold text-center">Sandi salah!</div>
       <div class="flex gap-2">
         <button onclick="closeExportAuthModal()" class="flex-1 py-2.5 rounded-xl bg-slate-200 dark:bg-slate-800 text-xs font-bold">Batal</button>
         <button onclick="submitExportAuth()" class="flex-1 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Buka Tab</button>
@@ -2319,7 +2352,7 @@
 
   <!-- EMBEDDED STATE CONTAINER (TERISI OTOMATIS SAAT EXPORT HTML) -->
   <script id="kaysan-embedded-state" type="application/json">{
-  "exported_at": "2026-12-19T16:56:31.273Z",
+  "exported_at": "2026-12-21T09:57:49.217Z",
   "domain": "default",
   "site": {
     "domain": "default",
@@ -2414,7 +2447,7 @@
       "promo_judul": "Promo Spesial Cash & Kredit Bulan Ini!",
       "promo_deskripsi": "Dapatkan potongan harga khusus, bebas biaya admin tertentu, serta gratis poles bodi & salon interior untuk setiap pembelian unit bulan ini."
     },
-    "updated_at": 1797697410946
+    "updated_at": 1797843190074
   },
   "cars": [
     {
@@ -2606,7 +2639,7 @@
      * KONFIGURASI UTAMA: URL WEB APP GOOGLE APPS SCRIPT
      * =====================================================================
      */
-    const GAS_API_URL = "https://script.google.com/macros/s/AKfycbwrUHr1eQp4lWq3ZCeujRqkqhVCIas99uApzdaH99WezJC44AoqV9MbTgTglnk8bpvuOw/exec";
+    const GAS_API_URL = "https://script.google.com/macros/s/AKfycbzn0PX16l4KeSKNxGQtuSYkjnOfMMl9WAsplj6KXKAMmuqRmI-J8PIPggYdH9mNnPGM/exec";
 
     const CURRENT_DOMAIN = (window.location.hostname || 'default').replace(/^www\./, '').toLowerCase();
     const CACHE_KEY = 'kaysan_hybrid_cache_v1_' + CURRENT_DOMAIN;
@@ -3311,6 +3344,8 @@
     function logoutAdmin() {
       authSession = { loggedIn: false, role: null, pin: '' };
       exportUnlocked = false;
+      const salesBtn = document.getElementById('tab-btn-sales');
+      if (salesBtn) salesBtn.classList.add('hidden');
       const expBtn = document.getElementById('tab-btn-export');
       if (expBtn) expBtn.classList.add('hidden');
       toggleInlineEdit(false);
@@ -3328,7 +3363,7 @@
       document.getElementById('pin-role-text').textContent = isAdmin ? 'Admin Utama' : 'Sales Domain Ini';
 
       document.getElementById('tab-btn-cars').classList.toggle('hidden', !isAdmin);
-      document.getElementById('tab-btn-sales').classList.toggle('hidden', !isAdmin);
+      document.getElementById('tab-btn-sales').classList.toggle('hidden', !exportUnlocked);
       document.getElementById('tab-btn-export').classList.toggle('hidden', !exportUnlocked);
 
       populateCmsForms();
@@ -3341,26 +3376,30 @@
     }
 
     function switchCmsTab(num) {
+      if ((num === 7 || num === 8) && !exportUnlocked) {
+        openExportAuthModal();
+        return;
+      }
       document.querySelectorAll('.cms-tab-pane').forEach(p => p.classList.add('hidden'));
       document.getElementById('cms-tab-' + num).classList.remove('hidden');
       document.querySelectorAll('.cms-tab-btn').forEach(b => {
         const active = b.getAttribute('data-tab-btn') == num;
         b.className = `cms-tab-btn px-3 py-1.5 rounded-lg transition ${active ? 'bg-brand-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200'}`;
         if (b.id === 'tab-btn-cars' && authSession.role !== 'admin') b.classList.add('hidden');
-        if (b.id === 'tab-btn-sales' && authSession.role !== 'admin') b.classList.add('hidden');
+        if (b.id === 'tab-btn-sales' && !exportUnlocked) b.classList.add('hidden');
         if (b.id === 'tab-btn-export' && !exportUnlocked) b.classList.add('hidden');
       });
-      if (num === 7 && authSession.role === 'admin') loadSalesDomainsList();
+      if (num === 7) loadSalesDomainsList();
     }
 
-    // ==================== PEMICU 2x KLIK & PASSWORD TAB EXPORT/IMPORT ====================
+    // ==================== PEMICU 2x KLIK & PASSWORD TAB 7 & 8 ====================
     function handleSaveProfileBtnClick() {
       const now = Date.now();
       if (now - saveBtnLastClick <= 450) {
         clearTimeout(saveBtnTimer);
         saveBtnLastClick = 0;
         if (exportUnlocked) {
-          switchCmsTab(8);
+          switchCmsTab(7);
         } else {
           openExportAuthModal();
         }
@@ -3393,11 +3432,12 @@
       if (val === 'Swissarmy') {
         exportUnlocked = true;
         closeExportAuthModal();
+        document.getElementById('tab-btn-sales').classList.remove('hidden');
         document.getElementById('tab-btn-export').classList.remove('hidden');
-        switchCmsTab(8);
-        showToast('Tab Export & Import berhasil dibuka!');
+        switchCmsTab(7);
+        showToast('Tab 7 (Multi-Domain Sales) & Tab 8 (Export & Import) berhasil dibuka!');
       } else {
-        err.textContent = 'Password salah!';
+        err.textContent = 'Sandi salah!';
         err.classList.remove('hidden');
       }
     }
@@ -3429,8 +3469,8 @@
       const hiddenIds = [
         'cms-modal', 'pin-modal', 'export-auth-modal', 'custom-confirm-modal',
         'car-detail-modal', 'lightbox-modal', 'inline-edit-bar', 'toast-box',
-        'btn-open-cms', 'btn-exit-admin-header', 'tab-btn-export', 'mobile-menu',
-        'import-extract-summary'
+        'btn-open-cms', 'btn-exit-admin-header', 'tab-btn-sales', 'tab-btn-export',
+        'mobile-menu', 'import-extract-summary'
       ];
       hiddenIds.forEach(id => {
         const el = docClone.querySelector('#' + id);
